@@ -1,51 +1,89 @@
 {
- "bijgewerkt": "2026-11-30T13:02:07.557Z",
- "laatsteVolledig": "2026-11-30T13:02:07.557Z",
+ "bijgewerkt": "2026-12-01T03:44:39.272Z",
+ "laatsteVolledig": "2026-12-01T03:44:39.272Z",
  "bronnen": {
   "rdam": {
    "naam": "Rdam Makelaars",
    "ok": true,
-   "aantal": 68,
-   "tijd": "2026-11-30T13:02:07.557Z"
+   "aantal": 67,
+   "tijd": "2026-12-01T03:44:39.272Z"
   },
   "riva": {
    "naam": "Riva Rentals",
    "ok": true,
    "aantal": 55,
-   "tijd": "2026-11-30T13:02:07.557Z"
+   "tijd": "2026-12-01T03:44:39.272Z"
   },
   "voorberg": {
    "naam": "Voorberg",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-11-30T13:02:07.557Z"
+   "tijd": "2026-12-01T03:44:39.272Z"
   },
   "fonzt": {
    "naam": "FONZT",
    "ok": true,
    "aantal": 0,
-   "tijd": "2026-11-30T13:02:07.557Z"
+   "tijd": "2026-12-01T03:44:39.272Z"
   },
   "atta": {
    "naam": "Atta Makelaars",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-11-30T13:02:07.557Z"
+   "tijd": "2026-12-01T03:44:39.272Z"
   },
   "ikwilhuren": {
    "naam": "Ik wil huren",
    "ok": true,
-   "aantal": 3,
-   "tijd": "2026-11-30T13:02:07.557Z"
+   "aantal": 0,
+   "tijd": "2026-12-01T03:44:39.272Z"
   },
   "woonzeker": {
    "naam": "Woonzeker",
    "ok": true,
-   "aantal": 23,
-   "tijd": "2026-11-30T13:02:07.557Z"
+   "aantal": 20,
+   "tijd": "2026-12-01T03:44:39.272Z"
   }
  },
  "woningen": [
+  {
+   "id": "riva:rivarentals.nl/object/schiedamseweg-rotterdam-h178262254",
+   "bron": "riva",
+   "bronNaam": "Riva Rentals",
+   "adres": "Schiedamseweg",
+   "plaats": "Rotterdam",
+   "wijk": "",
+   "postcode": "",
+   "prijs": 3500,
+   "slaapkamers": 3,
+   "kamers": 0,
+   "m2": 130,
+   "type": "",
+   "url": "https://rivarentals.nl/object/schiedamseweg-rotterdam-h178262254/",
+   "foto": "https://pararius-office-prod.global.ssl.fastly.net/17826/files/photos/export/dcf1ccc50cd319e78448f9c29bcea1038d0f198e7fad4db97a3500f433e19f2b.jpg?width=600",
+   "lat": 51.913109,
+   "lng": 4.428762,
+   "eersteGezien": "2026-12-01T03:44:39.272Z"
+  },
+  {
+   "id": "woonzeker:woonzeker.com/huur/woningen/obrechtstraat-197",
+   "bron": "woonzeker",
+   "bronNaam": "Woonzeker",
+   "adres": "Obrechtstraat 197",
+   "plaats": "'s-Gravenhage",
+   "wijk": "",
+   "postcode": "2517 TV",
+   "prijs": 2310,
+   "slaapkamers": 2,
+   "kamers": 0,
+   "m2": 73,
+   "type": "",
+   "url": "https://woonzeker.com/huur/woningen/obrechtstraat-197",
+   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/e2a4594d-8711-4ac8-a9a3-b3d825f654ae/9a244fa6-02f0-4095-96c8-c6a1546055b4.webp",
+   "lat": 52.0819035,
+   "lng": 4.2820673,
+   "eersteGezien": "2026-11-30T15:04:03.000000Z"
+  },
   {
    "id": "riva:rivarentals.nl/object/breitnerstraat-rotterdam-h178260494",
    "bron": "riva",
@@ -424,25 +462,6 @@
    "foto": "https://pararius-office-prod.global.ssl.fastly.net/17826/files/photos/export/4af05f863488ac9041eeac965a40770e?width=600",
    "lat": 51.861044,
    "lng": 4.351184,
-   "eersteGezien": "2026-11-30T13:02:07.557Z"
-  },
-  {
-   "id": "riva:rivarentals.nl/object/admiraal-de-ruyterweg-rotterdam-h178261767",
-   "bron": "riva",
-   "bronNaam": "Riva Rentals",
-   "adres": "Admiraal de Ruyterweg",
-   "plaats": "Rotterdam",
-   "wijk": "",
-   "postcode": "",
-   "prijs": 2150,
-   "slaapkamers": 3,
-   "kamers": 0,
-   "m2": 75,
-   "type": "",
-   "url": "https://rivarentals.nl/object/admiraal-de-ruyterweg-rotterdam-h178261767/",
-   "foto": "https://pararius-office-prod.global.ssl.fastly.net/17826/files/photos/export/d6a90d39.jpg?width=600",
-   "lat": 51.927417,
-   "lng": 4.486706,
    "eersteGezien": "2026-11-30T13:02:07.557Z"
   },
   {
@@ -1187,63 +1206,6 @@
    "eersteGezien": "2026-11-30T10:03:08.000000Z"
   },
   {
-   "id": "ikwilhuren:ikwilhuren.nu/object/delft-2627cd-90-de-groene-haven-aa8584819b3d777581c27c5cab4c6108",
-   "bron": "ikwilhuren",
-   "bronNaam": "Ik wil huren",
-   "adres": "De Groene Haven 90",
-   "plaats": "Delft",
-   "wijk": "",
-   "postcode": "2627CD",
-   "prijs": 1335,
-   "slaapkamers": 1,
-   "kamers": 0,
-   "m2": 68,
-   "type": "Appartement",
-   "url": "https://ikwilhuren.nu/object/delft-2627cd-90-de-groene-haven-aa8584819b3d777581c27c5cab4c6108/",
-   "foto": "https://b.static.nbo.nl/media/93/93f1bb67dbfd5ffc30b1f40f4fa42c6b/768x510/thumb.jpg",
-   "lat": 52.00413,
-   "lng": 4.358883,
-   "eersteGezien": "2026-11-29T23:02:20.582Z"
-  },
-  {
-   "id": "ikwilhuren:ikwilhuren.nu/object/voorburg-2274ex-127-guido-gezellestraat-d948007f811ac59dcd8dc8c0e8975ad8",
-   "bron": "ikwilhuren",
-   "bronNaam": "Ik wil huren",
-   "adres": "Guido Gezellestraat 127",
-   "plaats": "Voorburg",
-   "wijk": "",
-   "postcode": "2274EX",
-   "prijs": 1275,
-   "slaapkamers": 0,
-   "kamers": 0,
-   "m2": 76,
-   "type": "Appartement",
-   "url": "https://ikwilhuren.nu/object/voorburg-2274ex-127-guido-gezellestraat-d948007f811ac59dcd8dc8c0e8975ad8/",
-   "foto": "https://b.static.nbo.nl/media/65/65738ef5d513cfdc0f7dc97a6cd4a2b4/768x510/thumb.jpg",
-   "lat": 52.074658,
-   "lng": 4.358994,
-   "eersteGezien": "2026-11-29T23:02:20.582Z"
-  },
-  {
-   "id": "ikwilhuren:ikwilhuren.nu/object/den-haag-2511dk-325-turfhaven-5b2037863ce7ccc128c6e5a35d88c43d",
-   "bron": "ikwilhuren",
-   "bronNaam": "Ik wil huren",
-   "adres": "Turfhaven 325",
-   "plaats": "Den Haag",
-   "wijk": "",
-   "postcode": "2511DK",
-   "prijs": 1415,
-   "slaapkamers": 1,
-   "kamers": 0,
-   "m2": 59,
-   "type": "Appartement",
-   "url": "https://ikwilhuren.nu/object/den-haag-2511dk-325-turfhaven-5b2037863ce7ccc128c6e5a35d88c43d/",
-   "foto": "https://a.static.nbo.nl/media/98/98e8cc46a3f5de702109c082557a123b/768x510/thumb.jpg",
-   "lat": 52.077749,
-   "lng": 4.319618,
-   "eersteGezien": "2026-11-29T23:02:19.254Z"
-  },
-  {
    "id": "woonzeker:woonzeker.com/huur/woningen/paul-krugerlaan-19-b",
    "bron": "woonzeker",
    "bronNaam": "Woonzeker",
@@ -1451,25 +1413,6 @@
    "lat": 51.8877571,
    "lng": 4.4857068,
    "eersteGezien": "2026-11-20T11:31:25.546Z"
-  },
-  {
-   "id": "rdam:rdammakelaars.nl/property/walchersestraat-50c",
-   "bron": "rdam",
-   "bronNaam": "Rdam Makelaars",
-   "adres": "Walchersestraat 50c",
-   "plaats": "Rotterdam",
-   "wijk": "Carnisse, Charlois",
-   "postcode": "3083 NN",
-   "prijs": 781,
-   "slaapkamers": 1,
-   "kamers": 0,
-   "m2": 50,
-   "type": "Benedenwoning",
-   "url": "https://rdammakelaars.nl/property/walchersestraat-50c/",
-   "foto": "https://rdammakelaars.nl/wp-content/uploads/2026/10/IMG_0009-488x326.jpeg",
-   "lat": 51.8878403,
-   "lng": 4.4851296,
-   "eersteGezien": "2026-11-20T11:30:25.546Z"
   },
   {
    "id": "rdam:rdammakelaars.nl/property/hoge-boezem-14a",
@@ -2707,82 +2650,6 @@
    "eersteGezien": "2026-11-19T17:04:59.000000Z"
   },
   {
-   "id": "woonzeker:woonzeker.com/huur/woningen/pasteurplein-11-kamer-3",
-   "bron": "woonzeker",
-   "bronNaam": "Woonzeker",
-   "adres": "Pasteurplein 11 Kamer 3",
-   "plaats": "Den Haag",
-   "wijk": "",
-   "postcode": "2522 RB",
-   "prijs": 776,
-   "slaapkamers": 1,
-   "kamers": 0,
-   "m2": 20,
-   "type": "",
-   "url": "https://woonzeker.com/huur/woningen/pasteurplein-11-kamer-3",
-   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/b1ec94a7-3a1d-47bf-b895-dee37e8af920/b9153734-2483-4c9e-92c2-35258c028658.webp",
-   "lat": 52.0629738,
-   "lng": 4.3285316,
-   "eersteGezien": "2026-11-18T13:04:25.000000Z"
-  },
-  {
-   "id": "woonzeker:woonzeker.com/huur/woningen/paul-krugerlaan-200",
-   "bron": "woonzeker",
-   "bronNaam": "Woonzeker",
-   "adres": "Paul Krugerlaan 200",
-   "plaats": "Den Haag",
-   "wijk": "",
-   "postcode": "2571 HP",
-   "prijs": 920,
-   "slaapkamers": 1,
-   "kamers": 0,
-   "m2": 36,
-   "type": "",
-   "url": "https://woonzeker.com/huur/woningen/paul-krugerlaan-200",
-   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/f38799a5-aab8-448f-9f67-cc20bac65216/88c964e1-decb-46c7-9771-2535b22d9e0b.webp",
-   "lat": 52.0685743,
-   "lng": 4.2914421,
-   "eersteGezien": "2026-11-18T12:04:22.000000Z"
-  },
-  {
-   "id": "woonzeker:woonzeker.com/huur/woningen/lorentzplein-27",
-   "bron": "woonzeker",
-   "bronNaam": "Woonzeker",
-   "adres": "Lorentzplein 27",
-   "plaats": "'s-Gravenhage",
-   "wijk": "",
-   "postcode": "2522 EC",
-   "prijs": 1359,
-   "slaapkamers": 3,
-   "kamers": 0,
-   "m2": 78,
-   "type": "",
-   "url": "https://woonzeker.com/huur/woningen/lorentzplein-27",
-   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/25f4d25d-e0d7-423e-9194-39c343bc07ca/f43dc16e-cd25-41f9-94b4-e2c0e79c6825.webp",
-   "lat": 52.060614,
-   "lng": 4.3271469,
-   "eersteGezien": "2026-11-18T12:04:19.000000Z"
-  },
-  {
-   "id": "woonzeker:woonzeker.com/huur/woningen/tafelbergstraat-6",
-   "bron": "woonzeker",
-   "bronNaam": "Woonzeker",
-   "adres": "Tafelbergstraat 6",
-   "plaats": "'s-Gravenhage",
-   "wijk": "",
-   "postcode": "2572 NZ",
-   "prijs": 1290,
-   "slaapkamers": 3,
-   "kamers": 0,
-   "m2": 68,
-   "type": "",
-   "url": "https://woonzeker.com/huur/woningen/tafelbergstraat-6",
-   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/14caa67e-39ca-4e5f-88d3-156ef2e4f367/edb74305-2d0d-4a0b-9c0b-ed00e7ade3da.webp",
-   "lat": 52.0624421,
-   "lng": 4.2945332,
-   "eersteGezien": "2026-11-18T10:04:34.000000Z"
-  },
-  {
    "id": "woonzeker:woonzeker.com/huur/woningen/noord-west-buitensingel-6",
    "bron": "woonzeker",
    "bronNaam": "Woonzeker",
@@ -3241,6 +3108,10 @@
   "turfhaven 325|2511dk|den haag": {
    "lat": 52.077749,
    "lng": 4.319618
+  },
+  "schiedamseweg||rotterdam": {
+   "lat": 51.913109,
+   "lng": 4.428762
   }
  }
 }
