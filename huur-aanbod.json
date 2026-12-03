@@ -1,51 +1,165 @@
 {
- "bijgewerkt": "2026-12-02T17:14:31.222Z",
- "laatsteVolledig": "2026-12-02T17:14:31.222Z",
+ "bijgewerkt": "2026-12-03T18:49:50.666Z",
+ "laatsteVolledig": "2026-12-03T18:49:50.666Z",
  "bronnen": {
   "rdam": {
    "naam": "Rdam Makelaars",
    "ok": true,
    "aantal": 67,
-   "tijd": "2026-12-02T17:14:31.222Z"
+   "tijd": "2026-12-03T18:49:50.666Z"
   },
   "riva": {
    "naam": "Riva Rentals",
    "ok": true,
    "aantal": 57,
-   "tijd": "2026-12-02T17:14:31.222Z"
+   "tijd": "2026-12-03T18:49:50.666Z"
   },
   "voorberg": {
    "naam": "Voorberg",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-02T17:14:31.222Z"
+   "tijd": "2026-12-03T18:49:50.666Z"
   },
   "fonzt": {
    "naam": "FONZT",
    "ok": true,
    "aantal": 0,
-   "tijd": "2026-12-02T17:14:31.222Z"
+   "tijd": "2026-12-03T18:49:50.666Z"
   },
   "atta": {
    "naam": "Atta Makelaars",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-02T17:14:31.222Z"
+   "tijd": "2026-12-03T18:49:50.666Z"
   },
   "ikwilhuren": {
    "naam": "Ik wil huren",
    "ok": true,
-   "aantal": 16,
-   "tijd": "2026-12-02T17:14:31.222Z"
+   "aantal": 21,
+   "tijd": "2026-12-03T18:49:50.666Z"
   },
   "woonzeker": {
    "naam": "Woonzeker",
    "ok": true,
    "aantal": 21,
-   "tijd": "2026-12-02T17:14:31.222Z"
+   "tijd": "2026-12-03T18:49:50.666Z"
   }
  },
  "woningen": [
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/rotterdam-3072mk-300-van-der-hoevenplein-79a7d6947162e15e57f1456aa5f52a4a",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Van Der Hoevenplein 300",
+   "plaats": "Rotterdam",
+   "wijk": "",
+   "postcode": "3072MK",
+   "prijs": 1776,
+   "slaapkamers": 2,
+   "kamers": 0,
+   "m2": 90,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/rotterdam-3072mk-300-van-der-hoevenplein-79a7d6947162e15e57f1456aa5f52a4a/",
+   "foto": "https://a.static.nbo.nl/media/d1/d1e90163cb4f58f52d9f34516f85c5b4/768x510/thumb.jpg",
+   "lat": 51.905363,
+   "lng": 4.488435,
+   "eersteGezien": "2026-12-02T23:56:55.864Z"
+  },
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/den-haag-2518ax-9-l-kortenaerkade-56bf9d292b98ce339990174488063b53",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Kortenaerkade 9 L",
+   "plaats": "Den Haag",
+   "wijk": "",
+   "postcode": "2518AX",
+   "prijs": 1675,
+   "slaapkamers": 2,
+   "kamers": 0,
+   "m2": 89,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/den-haag-2518ax-9-l-kortenaerkade-56bf9d292b98ce339990174488063b53/",
+   "foto": "https://c.static.nbo.nl/media/ff/ff50940e7850e42ea28fc3bdc5212fc2/768x510/thumb.jpg",
+   "lat": 52.083062,
+   "lng": 4.30127,
+   "eersteGezien": "2026-12-02T23:56:54.510Z"
+  },
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/delft-2624gd-504-delflandplein-0ad94f417f78d472855e6dc45a90f11b",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Delflandplein 504",
+   "plaats": "Delft",
+   "wijk": "",
+   "postcode": "2624GD",
+   "prijs": 1002,
+   "slaapkamers": 0,
+   "kamers": 0,
+   "m2": 42,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/delft-2624gd-504-delflandplein-0ad94f417f78d472855e6dc45a90f11b/",
+   "foto": "https://a.static.nbo.nl/media/35/35d83c6866ba6bfbf9edeb88b0eacd98/768x510/thumb.jpg",
+   "lat": 51.996632,
+   "lng": 4.353812,
+   "eersteGezien": "2026-12-02T23:56:54.510Z"
+  },
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/delft-2624gd-146-delflandplein-2b43123d76595b1a490b7579d1657395",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Delflandplein 146",
+   "plaats": "Delft",
+   "wijk": "",
+   "postcode": "2624GD",
+   "prijs": 1207,
+   "slaapkamers": 2,
+   "kamers": 0,
+   "m2": 69,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/delft-2624gd-146-delflandplein-2b43123d76595b1a490b7579d1657395/",
+   "foto": "https://a.static.nbo.nl/media/fd/fd10f5afaa01b2371b43d3385ed9f32a/768x510/thumb.jpg",
+   "lat": 51.996632,
+   "lng": 4.353812,
+   "eersteGezien": "2026-12-02T23:56:54.510Z"
+  },
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/leiden-2316xd-382-schipholweg-ce9a7c50e11da593d919cdca1cc7a1a5",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "382",
+   "plaats": "Leiden",
+   "wijk": "",
+   "postcode": "2316XD",
+   "prijs": 1224,
+   "slaapkamers": 1,
+   "kamers": 0,
+   "m2": 65,
+   "type": "Schipholweg",
+   "url": "https://ikwilhuren.nu/object/leiden-2316xd-382-schipholweg-ce9a7c50e11da593d919cdca1cc7a1a5/",
+   "foto": "https://b.static.nbo.nl/media/ba/ba2951da731f5d3af7e22c7ca9bddd09/768x510/thumb.jpg",
+   "lat": 52.170517,
+   "lng": 4.487868,
+   "eersteGezien": "2026-12-02T18:50:07.120Z"
+  },
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/leiden-2316xd-142-schipholweg-0468d337ceed271c31223296b4a042b9",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "142",
+   "plaats": "Leiden",
+   "wijk": "",
+   "postcode": "2316XD",
+   "prijs": 1024,
+   "slaapkamers": 1,
+   "kamers": 0,
+   "m2": 52,
+   "type": "Schipholweg",
+   "url": "https://ikwilhuren.nu/object/leiden-2316xd-142-schipholweg-0468d337ceed271c31223296b4a042b9/",
+   "foto": "https://a.static.nbo.nl/media/8e/8ed746ead45aa15c90141cc0c4b4fa05/768x510/thumb.jpg",
+   "lat": 52.170039,
+   "lng": 4.487931,
+   "eersteGezien": "2026-12-02T18:50:05.864Z"
+  },
   {
    "id": "woonzeker:woonzeker.com/huur/woningen/steenlaan-121",
    "bron": "woonzeker",
@@ -444,44 +558,6 @@
    "lat": 51.908665,
    "lng": 4.499036,
    "eersteGezien": "2026-11-30T23:45:18.930Z"
-  },
-  {
-   "id": "ikwilhuren:ikwilhuren.nu/object/delft-2624be-80-rontgenweg-06f626ea0ef02f5e883090b0617f5bd9",
-   "bron": "ikwilhuren",
-   "bronNaam": "Ik wil huren",
-   "adres": "80",
-   "plaats": "Delft",
-   "wijk": "",
-   "postcode": "2624BE",
-   "prijs": 1427,
-   "slaapkamers": 2,
-   "kamers": 0,
-   "m2": 78,
-   "type": "Rontgenweg",
-   "url": "https://ikwilhuren.nu/object/delft-2624be-80-rontgenweg-06f626ea0ef02f5e883090b0617f5bd9/",
-   "foto": "https://d.static.nbo.nl/media/b7/b774efb02338f66f987dbf556499faf7/768x510/thumb.jpg",
-   "lat": 51.999897,
-   "lng": 4.358927,
-   "eersteGezien": "2026-11-30T21:58:29.467Z"
-  },
-  {
-   "id": "ikwilhuren:ikwilhuren.nu/object/delft-2624be-102-rontgenweg-6333835da0486caecb42c3b3633c76f2",
-   "bron": "ikwilhuren",
-   "bronNaam": "Ik wil huren",
-   "adres": "102",
-   "plaats": "Delft",
-   "wijk": "",
-   "postcode": "2624BE",
-   "prijs": 1160,
-   "slaapkamers": 1,
-   "kamers": 0,
-   "m2": 60,
-   "type": "Rontgenweg",
-   "url": "https://ikwilhuren.nu/object/delft-2624be-102-rontgenweg-6333835da0486caecb42c3b3633c76f2/",
-   "foto": "https://c.static.nbo.nl/media/04/04ec92e04f1a0b8b8566286c3a198455/768x510/thumb.jpg",
-   "lat": 51.999897,
-   "lng": 4.358927,
-   "eersteGezien": "2026-11-30T21:58:29.467Z"
   },
   {
    "id": "ikwilhuren:ikwilhuren.nu/object/delft-2624be-162-rontgenweg-8d0f0d8aaa57bb6126cf34f0a13e4153",
@@ -1641,6 +1717,25 @@
    "lat": 52.0733752,
    "lng": 4.2771295,
    "eersteGezien": "2026-11-30T10:03:08.000000Z"
+  },
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/den-haag-2511dk-325-turfhaven-5b2037863ce7ccc128c6e5a35d88c43d",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Turfhaven 325",
+   "plaats": "Den Haag",
+   "wijk": "",
+   "postcode": "2511DK",
+   "prijs": 1415,
+   "slaapkamers": 1,
+   "kamers": 0,
+   "m2": 59,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/den-haag-2511dk-325-turfhaven-5b2037863ce7ccc128c6e5a35d88c43d/",
+   "foto": "https://a.static.nbo.nl/media/98/98e8cc46a3f5de702109c082557a123b/768x510/thumb.jpg",
+   "lat": 52.077749,
+   "lng": 4.319618,
+   "eersteGezien": "2026-11-29T23:57:03.167Z"
   },
   {
    "id": "woonzeker:woonzeker.com/huur/woningen/paul-krugerlaan-19-b",
@@ -3569,6 +3664,30 @@
   "delflandplein 382|2624gd|delft": {
    "lat": 51.996632,
    "lng": 4.353812
+  },
+  "van der hoevenplein 300|3072mk|rotterdam": {
+   "lat": 51.905363,
+   "lng": 4.488435
+  },
+  "kortenaerkade 9 l|2518ax|den haag": {
+   "lat": 52.083062,
+   "lng": 4.30127
+  },
+  "delflandplein 504|2624gd|delft": {
+   "lat": 51.996632,
+   "lng": 4.353812
+  },
+  "delflandplein 146|2624gd|delft": {
+   "lat": 51.996632,
+   "lng": 4.353812
+  },
+  "382|2316xd|leiden": {
+   "lat": 52.170517,
+   "lng": 4.487868
+  },
+  "142|2316xd|leiden": {
+   "lat": 52.170039,
+   "lng": 4.487931
   }
  }
 }
