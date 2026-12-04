@@ -1,48 +1,48 @@
 {
- "bijgewerkt": "2026-12-03T18:49:50.666Z",
- "laatsteVolledig": "2026-12-03T18:49:50.666Z",
+ "bijgewerkt": "2026-12-04T09:50:15.823Z",
+ "laatsteVolledig": "2026-12-04T09:50:15.823Z",
  "bronnen": {
   "rdam": {
    "naam": "Rdam Makelaars",
    "ok": true,
    "aantal": 67,
-   "tijd": "2026-12-03T18:49:50.666Z"
+   "tijd": "2026-12-04T09:50:15.823Z"
   },
   "riva": {
    "naam": "Riva Rentals",
    "ok": true,
    "aantal": 57,
-   "tijd": "2026-12-03T18:49:50.666Z"
+   "tijd": "2026-12-04T09:50:15.823Z"
   },
   "voorberg": {
    "naam": "Voorberg",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-03T18:49:50.666Z"
+   "tijd": "2026-12-04T09:50:15.823Z"
   },
   "fonzt": {
    "naam": "FONZT",
    "ok": true,
    "aantal": 0,
-   "tijd": "2026-12-03T18:49:50.666Z"
+   "tijd": "2026-12-04T09:50:15.823Z"
   },
   "atta": {
    "naam": "Atta Makelaars",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-03T18:49:50.666Z"
+   "tijd": "2026-12-04T09:50:15.823Z"
   },
   "ikwilhuren": {
    "naam": "Ik wil huren",
    "ok": true,
-   "aantal": 21,
-   "tijd": "2026-12-03T18:49:50.666Z"
+   "aantal": 18,
+   "tijd": "2026-12-04T09:50:15.823Z"
   },
   "woonzeker": {
    "naam": "Woonzeker",
    "ok": true,
    "aantal": 21,
-   "tijd": "2026-12-03T18:49:50.666Z"
+   "tijd": "2026-12-04T09:50:15.823Z"
   }
  },
  "woningen": [
@@ -140,25 +140,6 @@
    "lat": 52.170517,
    "lng": 4.487868,
    "eersteGezien": "2026-12-02T18:50:07.120Z"
-  },
-  {
-   "id": "ikwilhuren:ikwilhuren.nu/object/leiden-2316xd-142-schipholweg-0468d337ceed271c31223296b4a042b9",
-   "bron": "ikwilhuren",
-   "bronNaam": "Ik wil huren",
-   "adres": "142",
-   "plaats": "Leiden",
-   "wijk": "",
-   "postcode": "2316XD",
-   "prijs": 1024,
-   "slaapkamers": 1,
-   "kamers": 0,
-   "m2": 52,
-   "type": "Schipholweg",
-   "url": "https://ikwilhuren.nu/object/leiden-2316xd-142-schipholweg-0468d337ceed271c31223296b4a042b9/",
-   "foto": "https://a.static.nbo.nl/media/8e/8ed746ead45aa15c90141cc0c4b4fa05/768x510/thumb.jpg",
-   "lat": 52.170039,
-   "lng": 4.487931,
-   "eersteGezien": "2026-12-02T18:50:05.864Z"
   },
   {
    "id": "woonzeker:woonzeker.com/huur/woningen/steenlaan-121",
@@ -292,25 +273,6 @@
    "lat": 51.990826,
    "lng": 4.455674,
    "eersteGezien": "2026-12-01T23:17:11.410Z"
-  },
-  {
-   "id": "ikwilhuren:ikwilhuren.nu/object/delft-2624gd-496-delflandplein-69cf58524823cb283fd42c570d1fa694",
-   "bron": "ikwilhuren",
-   "bronNaam": "Ik wil huren",
-   "adres": "Delflandplein 496",
-   "plaats": "Delft",
-   "wijk": "",
-   "postcode": "2624GD",
-   "prijs": 1033,
-   "slaapkamers": 1,
-   "kamers": 0,
-   "m2": 43,
-   "type": "Appartement",
-   "url": "https://ikwilhuren.nu/object/delft-2624gd-496-delflandplein-69cf58524823cb283fd42c570d1fa694/",
-   "foto": "https://a.static.nbo.nl/media/b3/b3489be76f3cb90c31020e6e3aff01c4/768x510/thumb.jpg",
-   "lat": 51.996632,
-   "lng": 4.353812,
-   "eersteGezien": "2026-12-01T23:17:10.225Z"
   },
   {
    "id": "ikwilhuren:ikwilhuren.nu/object/delft-2624gd-52-delflandplein-a9e2dee016556730572a3b81d6fb0460",
@@ -1717,25 +1679,6 @@
    "lat": 52.0733752,
    "lng": 4.2771295,
    "eersteGezien": "2026-11-30T10:03:08.000000Z"
-  },
-  {
-   "id": "ikwilhuren:ikwilhuren.nu/object/den-haag-2511dk-325-turfhaven-5b2037863ce7ccc128c6e5a35d88c43d",
-   "bron": "ikwilhuren",
-   "bronNaam": "Ik wil huren",
-   "adres": "Turfhaven 325",
-   "plaats": "Den Haag",
-   "wijk": "",
-   "postcode": "2511DK",
-   "prijs": 1415,
-   "slaapkamers": 1,
-   "kamers": 0,
-   "m2": 59,
-   "type": "Appartement",
-   "url": "https://ikwilhuren.nu/object/den-haag-2511dk-325-turfhaven-5b2037863ce7ccc128c6e5a35d88c43d/",
-   "foto": "https://a.static.nbo.nl/media/98/98e8cc46a3f5de702109c082557a123b/768x510/thumb.jpg",
-   "lat": 52.077749,
-   "lng": 4.319618,
-   "eersteGezien": "2026-11-29T23:57:03.167Z"
   },
   {
    "id": "woonzeker:woonzeker.com/huur/woningen/paul-krugerlaan-19-b",
