@@ -1,51 +1,146 @@
 {
- "bijgewerkt": "2026-12-07T02:41:45.444Z",
- "laatsteVolledig": "2026-12-07T02:41:45.444Z",
+ "bijgewerkt": "2026-12-07T12:06:52.006Z",
+ "laatsteVolledig": "2026-12-07T12:06:52.006Z",
  "bronnen": {
   "rdam": {
    "naam": "Rdam Makelaars",
    "ok": true,
    "aantal": 67,
-   "tijd": "2026-12-07T02:41:45.444Z"
+   "tijd": "2026-12-07T12:06:52.006Z"
   },
   "riva": {
    "naam": "Riva Rentals",
    "ok": true,
-   "aantal": 57,
-   "tijd": "2026-12-07T02:41:45.444Z"
+   "aantal": 58,
+   "tijd": "2026-12-07T12:06:52.006Z"
   },
   "voorberg": {
    "naam": "Voorberg",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-07T02:41:45.444Z"
+   "tijd": "2026-12-07T12:06:52.006Z"
   },
   "fonzt": {
    "naam": "FONZT",
    "ok": true,
    "aantal": 0,
-   "tijd": "2026-12-07T02:41:45.444Z"
+   "tijd": "2026-12-07T12:06:52.006Z"
   },
   "atta": {
    "naam": "Atta Makelaars",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-07T02:41:45.444Z"
+   "tijd": "2026-12-07T12:06:52.006Z"
   },
   "ikwilhuren": {
    "naam": "Ik wil huren",
    "ok": true,
-   "aantal": 0,
-   "tijd": "2026-12-07T02:41:45.444Z"
+   "aantal": 3,
+   "tijd": "2026-12-07T12:06:52.006Z"
   },
   "woonzeker": {
    "naam": "Woonzeker",
    "ok": true,
-   "aantal": 18,
-   "tijd": "2026-12-07T02:41:45.444Z"
+   "aantal": 19,
+   "tijd": "2026-12-07T12:06:52.006Z"
   }
  },
  "woningen": [
+  {
+   "id": "riva:rivarentals.nl/object/westerbeekstraat-rotterdam-h178262256",
+   "bron": "riva",
+   "bronNaam": "Riva Rentals",
+   "adres": "Westerbeekstraat",
+   "plaats": "Rotterdam",
+   "wijk": "",
+   "postcode": "",
+   "prijs": 3500,
+   "slaapkamers": 3,
+   "kamers": 0,
+   "m2": 128,
+   "type": "",
+   "url": "https://rivarentals.nl/object/westerbeekstraat-rotterdam-h178262256/",
+   "foto": "https://pararius-office-prod.global.ssl.fastly.net/17826/files/photos/export/94e58f801162fdce0a92e3db560637b4dbfce1ee42f07037986e39454bd88280.jpg?width=600",
+   "lat": 51.893429,
+   "lng": 4.514379,
+   "eersteGezien": "2026-12-07T12:06:52.006Z"
+  },
+  {
+   "id": "woonzeker:woonzeker.com/huur/woningen/regentesselaan-183-e",
+   "bron": "woonzeker",
+   "bronNaam": "Woonzeker",
+   "adres": "Regentesselaan 183 E",
+   "plaats": "Den Haag",
+   "wijk": "",
+   "postcode": "2562 CX",
+   "prijs": 644,
+   "slaapkamers": 1,
+   "kamers": 0,
+   "m2": 21,
+   "type": "",
+   "url": "https://woonzeker.com/huur/woningen/regentesselaan-183-e",
+   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/edda585c-5f85-48e0-ad5f-b28ac8059fc5/ea6a656e-eabf-4c7c-b92a-23275e5cc3d7.webp",
+   "lat": 52.0747898,
+   "lng": 4.2831644,
+   "eersteGezien": "2026-12-07T12:04:04.000000Z"
+  },
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/rotterdam-3075rs-19-frits-touwstraat-1d11ef7a1fcda99b1ecf830deafb7e9d",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Frits Touwstraat 19",
+   "plaats": "Rotterdam",
+   "wijk": "",
+   "postcode": "3075RS",
+   "prijs": 1485,
+   "slaapkamers": 4,
+   "kamers": 0,
+   "m2": 113,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/rotterdam-3075rs-19-frits-touwstraat-1d11ef7a1fcda99b1ecf830deafb7e9d/",
+   "foto": "https://d.static.nbo.nl/media/59/599c64959c7dadd9c01082a56b97cf01/768x510/thumb.jpg",
+   "lat": 51.884174,
+   "lng": 4.502868,
+   "eersteGezien": "2026-12-06T23:15:01.523Z"
+  },
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/den-haag-2512bl-1-d-1-paviljoensgracht-3469a44ad64341c31c274cc5e65d41c0",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Paviljoensgracht 1 D-1",
+   "plaats": "Den Haag",
+   "wijk": "",
+   "postcode": "2512BL",
+   "prijs": 1094,
+   "slaapkamers": 1,
+   "kamers": 0,
+   "m2": 59,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/den-haag-2512bl-1-d-1-paviljoensgracht-3469a44ad64341c31c274cc5e65d41c0/",
+   "foto": "https://a.static.nbo.nl/media/8c/8c41a76a4704eaa4080551f7f8c74228/768x510/thumb.jpg",
+   "lat": 52.074423,
+   "lng": 4.310788,
+   "eersteGezien": "2026-12-06T23:15:01.523Z"
+  },
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/alphen-aan-de-rijn-2405wb-84-dr-a-d-sacharovlaan-0992e3abcc6e60b94afc21d7fbb43a77",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Dr. A.d. Sacharovlaan 84",
+   "plaats": "Alphen Aan De Rijn",
+   "wijk": "",
+   "postcode": "2405WB",
+   "prijs": 1794,
+   "slaapkamers": 2,
+   "kamers": 0,
+   "m2": 96,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/alphen-aan-de-rijn-2405wb-84-dr-a-d-sacharovlaan-0992e3abcc6e60b94afc21d7fbb43a77/",
+   "foto": "https://b.static.nbo.nl/media/a5/a5022091c3ac756338b08b1bba9c0f7a/768x510/thumb.jpg",
+   "lat": 52.128009,
+   "lng": 4.653992,
+   "eersteGezien": "2026-12-06T23:15:01.523Z"
+  },
   {
    "id": "woonzeker:woonzeker.com/huur/woningen/wolweversgaarde-767",
    "bron": "woonzeker",
@@ -3232,6 +3327,22 @@
   "142|2316xd|leiden": {
    "lat": 52.170039,
    "lng": 4.487931
+  },
+  "westerbeekstraat||rotterdam": {
+   "lat": 51.893429,
+   "lng": 4.514379
+  },
+  "frits touwstraat 19|3075rs|rotterdam": {
+   "lat": 51.884174,
+   "lng": 4.502868
+  },
+  "paviljoensgracht 1 d-1|2512bl|den haag": {
+   "lat": 52.074423,
+   "lng": 4.310788
+  },
+  "dr. a.d. sacharovlaan 84|2405wb|alphen aan de rijn": {
+   "lat": 52.128009,
+   "lng": 4.653992
   }
  }
 }
