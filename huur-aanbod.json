@@ -1,51 +1,108 @@
 {
- "bijgewerkt": "2026-12-08T01:52:09.164Z",
- "laatsteVolledig": "2026-12-08T01:52:09.164Z",
+ "bijgewerkt": "2026-12-08T12:25:59.013Z",
+ "laatsteVolledig": "2026-12-08T12:25:59.013Z",
  "bronnen": {
   "rdam": {
    "naam": "Rdam Makelaars",
    "ok": true,
    "aantal": 67,
-   "tijd": "2026-12-08T01:52:09.164Z"
+   "tijd": "2026-12-08T12:25:59.013Z"
   },
   "riva": {
    "naam": "Riva Rentals",
    "ok": true,
    "aantal": 58,
-   "tijd": "2026-12-08T01:52:09.164Z"
+   "tijd": "2026-12-08T12:25:59.013Z"
   },
   "voorberg": {
    "naam": "Voorberg",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-08T01:52:09.164Z"
+   "tijd": "2026-12-08T12:25:59.013Z"
   },
   "fonzt": {
    "naam": "FONZT",
    "ok": true,
    "aantal": 0,
-   "tijd": "2026-12-08T01:52:09.164Z"
+   "tijd": "2026-12-08T12:25:59.013Z"
   },
   "atta": {
    "naam": "Atta Makelaars",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-08T01:52:09.164Z"
+   "tijd": "2026-12-08T12:25:59.013Z"
   },
   "ikwilhuren": {
    "naam": "Ik wil huren",
    "ok": true,
    "aantal": 6,
-   "tijd": "2026-12-08T01:52:09.164Z"
+   "tijd": "2026-12-08T12:25:59.013Z"
   },
   "woonzeker": {
    "naam": "Woonzeker",
    "ok": true,
    "aantal": 17,
-   "tijd": "2026-12-08T01:52:09.164Z"
+   "tijd": "2026-12-08T12:25:59.013Z"
   }
  },
  "woningen": [
+  {
+   "id": "riva:rivarentals.nl/object/f-van-der-poest-clementlaan-poortugaal-h178261982",
+   "bron": "riva",
+   "bronNaam": "Riva Rentals",
+   "adres": "F. van der Poest Clementlaan",
+   "plaats": "Poortugaal",
+   "wijk": "",
+   "postcode": "",
+   "prijs": 3500,
+   "slaapkamers": 3,
+   "kamers": 0,
+   "m2": 132,
+   "type": "",
+   "url": "https://rivarentals.nl/object/f-van-der-poest-clementlaan-poortugaal-h178261982/",
+   "foto": "https://pararius-office-prod.global.ssl.fastly.net/17826/files/photos/export/803cdb46669e0de37693dcea66f18181?width=600",
+   "lat": 51.858379,
+   "lng": 4.393883,
+   "eersteGezien": "2026-12-08T12:25:59.013Z"
+  },
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/rotterdam-3011wk-77-b-wijnhaven-6ca86ef7c6e1b4b522ded4932c361a0c",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Wijnhaven 77 B",
+   "plaats": "Rotterdam",
+   "wijk": "",
+   "postcode": "3011WK",
+   "prijs": 1900,
+   "slaapkamers": 2,
+   "kamers": 0,
+   "m2": 82,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/rotterdam-3011wk-77-b-wijnhaven-6ca86ef7c6e1b4b522ded4932c361a0c/",
+   "foto": "https://d.static.nbo.nl/media/c6/c6ddff6a24d45c38779ff8d3a3fa6556/768x510/thumb.jpg",
+   "lat": 51.917683,
+   "lng": 4.486298,
+   "eersteGezien": "2026-12-07T23:34:48.838Z"
+  },
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/den-haag-2516ck-147-a-maanplein-664ec15af16d2817271750d12e3b5dbd",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Maanplein 147 A",
+   "plaats": "Den Haag",
+   "wijk": "",
+   "postcode": "2516CK",
+   "prijs": 1492,
+   "slaapkamers": 0,
+   "kamers": 0,
+   "m2": 85,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/den-haag-2516ck-147-a-maanplein-664ec15af16d2817271750d12e3b5dbd/",
+   "foto": "https://a.static.nbo.nl/media/f5/f5ed21676209fbd656c293661e0a0dc8/768x510/thumb.jpg",
+   "lat": 52.06669,
+   "lng": 4.350987,
+   "eersteGezien": "2026-12-07T23:34:48.838Z"
+  },
   {
    "id": "riva:rivarentals.nl/object/westerbeekstraat-rotterdam-h178262256",
    "bron": "riva",
@@ -83,44 +140,6 @@
    "lat": 52.0747898,
    "lng": 4.2831644,
    "eersteGezien": "2026-12-07T12:04:04.000000Z"
-  },
-  {
-   "id": "ikwilhuren:ikwilhuren.nu/object/rotterdam-3015gm-325-karl-weisbardstraat-a3c734e74c12bd6a36ba3f9a6ed00d7e",
-   "bron": "ikwilhuren",
-   "bronNaam": "Ik wil huren",
-   "adres": "Karl Weisbardstraat 325",
-   "plaats": "Rotterdam",
-   "wijk": "",
-   "postcode": "3015GM",
-   "prijs": 1598,
-   "slaapkamers": 1,
-   "kamers": 0,
-   "m2": 65,
-   "type": "Appartement",
-   "url": "https://ikwilhuren.nu/object/rotterdam-3015gm-325-karl-weisbardstraat-a3c734e74c12bd6a36ba3f9a6ed00d7e/",
-   "foto": "https://d.static.nbo.nl/media/ae/aef4290080e8fe366bcf9031c377d80b/768x510/thumb.jpg",
-   "lat": 51.90876,
-   "lng": 4.464822,
-   "eersteGezien": "2026-12-06T23:56:18.789Z"
-  },
-  {
-   "id": "ikwilhuren:ikwilhuren.nu/object/schiedam-3119xt-669-s-gravelandseweg-33e63ba42b177f81dedca384a3725aee",
-   "bron": "ikwilhuren",
-   "bronNaam": "Ik wil huren",
-   "adres": "'s-gravelandseweg 669",
-   "plaats": "Schiedam",
-   "wijk": "",
-   "postcode": "3119XT",
-   "prijs": 1415,
-   "slaapkamers": 1,
-   "kamers": 0,
-   "m2": 69,
-   "type": "Appartement",
-   "url": "https://ikwilhuren.nu/object/schiedam-3119xt-669-s-gravelandseweg-33e63ba42b177f81dedca384a3725aee/",
-   "foto": "https://c.static.nbo.nl/media/0a/0adb70bd989fb2d018316534ec889961/768x510/thumb.jpg",
-   "lat": 51.920827,
-   "lng": 4.402722,
-   "eersteGezien": "2026-12-06T23:56:18.789Z"
   },
   {
    "id": "ikwilhuren:ikwilhuren.nu/object/schiedam-3119xt-715-s-gravelandseweg-1c14286a485243f167d4977f8a19417e",
@@ -671,25 +690,6 @@
    "foto": "https://pararius-office-prod.global.ssl.fastly.net/17826/files/photos/export/12f790ff.jpg?width=600",
    "lat": 51.926324,
    "lng": 4.486154,
-   "eersteGezien": "2026-11-30T13:02:07.557Z"
-  },
-  {
-   "id": "riva:rivarentals.nl/object/willem-beukelszstraat-rotterdam-h178260122",
-   "bron": "riva",
-   "bronNaam": "Riva Rentals",
-   "adres": "Willem Beukelszstraat",
-   "plaats": "Rotterdam",
-   "wijk": "",
-   "postcode": "",
-   "prijs": 1350,
-   "slaapkamers": 1,
-   "kamers": 0,
-   "m2": 38,
-   "type": "",
-   "url": "https://rivarentals.nl/object/willem-beukelszstraat-rotterdam-h178260122/",
-   "foto": "https://pararius-office-prod.global.ssl.fastly.net/17826/files/photos/export/53902571.1771896507-891.jpg?width=600",
-   "lat": 51.914716,
-   "lng": 4.435948,
    "eersteGezien": "2026-11-30T13:02:07.557Z"
   },
   {
@@ -3374,6 +3374,18 @@
   "'s-gravelandseweg 715|3119xt|schiedam": {
    "lat": 51.92083,
    "lng": 4.402719
+  },
+  "f. van der poest clementlaan||poortugaal": {
+   "lat": 51.858379,
+   "lng": 4.393883
+  },
+  "wijnhaven 77 b|3011wk|rotterdam": {
+   "lat": 51.917683,
+   "lng": 4.486298
+  },
+  "maanplein 147 a|2516ck|den haag": {
+   "lat": 52.06669,
+   "lng": 4.350987
   }
  }
 }
