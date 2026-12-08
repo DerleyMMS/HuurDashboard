@@ -1,48 +1,48 @@
 {
- "bijgewerkt": "2026-12-07T12:06:52.006Z",
- "laatsteVolledig": "2026-12-07T12:06:52.006Z",
+ "bijgewerkt": "2026-12-08T01:52:09.164Z",
+ "laatsteVolledig": "2026-12-08T01:52:09.164Z",
  "bronnen": {
   "rdam": {
    "naam": "Rdam Makelaars",
    "ok": true,
    "aantal": 67,
-   "tijd": "2026-12-07T12:06:52.006Z"
+   "tijd": "2026-12-08T01:52:09.164Z"
   },
   "riva": {
    "naam": "Riva Rentals",
    "ok": true,
    "aantal": 58,
-   "tijd": "2026-12-07T12:06:52.006Z"
+   "tijd": "2026-12-08T01:52:09.164Z"
   },
   "voorberg": {
    "naam": "Voorberg",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-07T12:06:52.006Z"
+   "tijd": "2026-12-08T01:52:09.164Z"
   },
   "fonzt": {
    "naam": "FONZT",
    "ok": true,
    "aantal": 0,
-   "tijd": "2026-12-07T12:06:52.006Z"
+   "tijd": "2026-12-08T01:52:09.164Z"
   },
   "atta": {
    "naam": "Atta Makelaars",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-07T12:06:52.006Z"
+   "tijd": "2026-12-08T01:52:09.164Z"
   },
   "ikwilhuren": {
    "naam": "Ik wil huren",
    "ok": true,
-   "aantal": 3,
-   "tijd": "2026-12-07T12:06:52.006Z"
+   "aantal": 6,
+   "tijd": "2026-12-08T01:52:09.164Z"
   },
   "woonzeker": {
    "naam": "Woonzeker",
    "ok": true,
-   "aantal": 19,
-   "tijd": "2026-12-07T12:06:52.006Z"
+   "aantal": 17,
+   "tijd": "2026-12-08T01:52:09.164Z"
   }
  },
  "woningen": [
@@ -83,6 +83,63 @@
    "lat": 52.0747898,
    "lng": 4.2831644,
    "eersteGezien": "2026-12-07T12:04:04.000000Z"
+  },
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/rotterdam-3015gm-325-karl-weisbardstraat-a3c734e74c12bd6a36ba3f9a6ed00d7e",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Karl Weisbardstraat 325",
+   "plaats": "Rotterdam",
+   "wijk": "",
+   "postcode": "3015GM",
+   "prijs": 1598,
+   "slaapkamers": 1,
+   "kamers": 0,
+   "m2": 65,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/rotterdam-3015gm-325-karl-weisbardstraat-a3c734e74c12bd6a36ba3f9a6ed00d7e/",
+   "foto": "https://d.static.nbo.nl/media/ae/aef4290080e8fe366bcf9031c377d80b/768x510/thumb.jpg",
+   "lat": 51.90876,
+   "lng": 4.464822,
+   "eersteGezien": "2026-12-06T23:56:18.789Z"
+  },
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/schiedam-3119xt-669-s-gravelandseweg-33e63ba42b177f81dedca384a3725aee",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "'s-gravelandseweg 669",
+   "plaats": "Schiedam",
+   "wijk": "",
+   "postcode": "3119XT",
+   "prijs": 1415,
+   "slaapkamers": 1,
+   "kamers": 0,
+   "m2": 69,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/schiedam-3119xt-669-s-gravelandseweg-33e63ba42b177f81dedca384a3725aee/",
+   "foto": "https://c.static.nbo.nl/media/0a/0adb70bd989fb2d018316534ec889961/768x510/thumb.jpg",
+   "lat": 51.920827,
+   "lng": 4.402722,
+   "eersteGezien": "2026-12-06T23:56:18.789Z"
+  },
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/schiedam-3119xt-715-s-gravelandseweg-1c14286a485243f167d4977f8a19417e",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "'s-gravelandseweg 715",
+   "plaats": "Schiedam",
+   "wijk": "",
+   "postcode": "3119XT",
+   "prijs": 1153,
+   "slaapkamers": 1,
+   "kamers": 0,
+   "m2": 68,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/schiedam-3119xt-715-s-gravelandseweg-1c14286a485243f167d4977f8a19417e/",
+   "foto": "https://b.static.nbo.nl/media/08/083f3544e70a20014f5fe5978997438a/768x510/thumb.jpg",
+   "lat": 51.92083,
+   "lng": 4.402719,
+   "eersteGezien": "2026-12-06T23:56:17.490Z"
   },
   {
    "id": "ikwilhuren:ikwilhuren.nu/object/rotterdam-3075rs-19-frits-touwstraat-1d11ef7a1fcda99b1ecf830deafb7e9d",
@@ -288,7 +345,7 @@
    "m2": 73,
    "type": "",
    "url": "https://woonzeker.com/huur/woningen/oudemansstraat-341",
-   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/4eeae446-a733-4aeb-85d6-4bab5340b539/f6f73760-ee19-4d1d-86e0-cabff08d414e.webp",
+   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/bf363892-4bf1-4149-a8d9-7e4fa5313357/906f6058-b9b6-4c99-9377-ee0c761933fb.webp",
    "lat": 52.0596158,
    "lng": 4.3281714,
    "eersteGezien": "2026-12-01T09:04:25.000000Z"
@@ -311,25 +368,6 @@
    "lat": 52.0708636,
    "lng": 4.2757788,
    "eersteGezien": "2026-12-01T09:04:25.000000Z"
-  },
-  {
-   "id": "woonzeker:woonzeker.com/huur/woningen/obrechtstraat-197",
-   "bron": "woonzeker",
-   "bronNaam": "Woonzeker",
-   "adres": "Obrechtstraat 197",
-   "plaats": "'s-Gravenhage",
-   "wijk": "",
-   "postcode": "2517 TV",
-   "prijs": 2310,
-   "slaapkamers": 2,
-   "kamers": 0,
-   "m2": 73,
-   "type": "",
-   "url": "https://woonzeker.com/huur/woningen/obrechtstraat-197",
-   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/e2a4594d-8711-4ac8-a9a3-b3d825f654ae/9a244fa6-02f0-4095-96c8-c6a1546055b4.webp",
-   "lat": 52.0819035,
-   "lng": 4.2820673,
-   "eersteGezien": "2026-11-30T15:04:03.000000Z"
   },
   {
    "id": "riva:rivarentals.nl/object/breitnerstraat-rotterdam-h178260494",
@@ -529,13 +567,13 @@
    "plaats": "Rotterdam",
    "wijk": "",
    "postcode": "",
-   "prijs": 3000,
+   "prijs": 2800,
    "slaapkamers": 2,
    "kamers": 0,
    "m2": 73,
    "type": "",
    "url": "https://rivarentals.nl/object/henegouwerlaan-rotterdam-h178262250/",
-   "foto": "https://pararius-office-prod.global.ssl.fastly.net/17826/files/photos/export/94df9954.jpg?width=600",
+   "foto": "https://pararius-office-prod.global.ssl.fastly.net/17826/files/photos/export/0c35faaf55264554412a14a203d7f753f1bf87533663475996fc2f00dc76beef.jpg?width=600",
    "lat": 51.920875,
    "lng": 4.463182,
    "eersteGezien": "2026-11-30T13:02:07.557Z"
@@ -1375,25 +1413,6 @@
    "lat": 51.958837,
    "lng": 4.513571,
    "eersteGezien": "2026-11-30T13:02:07.557Z"
-  },
-  {
-   "id": "woonzeker:woonzeker.com/huur/woningen/weimarstraat-120-d",
-   "bron": "woonzeker",
-   "bronNaam": "Woonzeker",
-   "adres": "Weimarstraat 120 D",
-   "plaats": "Den Haag",
-   "wijk": "",
-   "postcode": "2562 HC",
-   "prijs": 864,
-   "slaapkamers": 1,
-   "kamers": 0,
-   "m2": 32,
-   "type": "",
-   "url": "https://woonzeker.com/huur/woningen/weimarstraat-120-d",
-   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/971c4a66-0f6a-47cf-9d7f-ce3ca7d50d8f/b47d13ae-521e-4084-8969-fb72b186fffd.webp",
-   "lat": 52.0759336,
-   "lng": 4.2816142,
-   "eersteGezien": "2026-11-30T12:04:12.000000Z"
   },
   {
    "id": "woonzeker:woonzeker.com/huur/woningen/drebbelstraat-89",
@@ -2853,7 +2872,7 @@
    "m2": 92,
    "type": "",
    "url": "https://woonzeker.com/huur/woningen/mijnsherenlaan-134-d",
-   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/761e0c8d-e9a5-46d7-b3e0-6daef3bb95f7/ccf20241-a4d5-4765-8e66-5837d2686d30.webp",
+   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/2d8c36e0-ea7f-4411-8609-5019b892d6ac/2e88c70b-b907-4931-b466-ce477f21b996.webp",
    "lat": 51.8921804,
    "lng": 4.4903789,
    "eersteGezien": "2026-10-16T12:07:11.000000Z"
@@ -3343,6 +3362,18 @@
   "dr. a.d. sacharovlaan 84|2405wb|alphen aan de rijn": {
    "lat": 52.128009,
    "lng": 4.653992
+  },
+  "karl weisbardstraat 325|3015gm|rotterdam": {
+   "lat": 51.90876,
+   "lng": 4.464822
+  },
+  "'s-gravelandseweg 669|3119xt|schiedam": {
+   "lat": 51.920827,
+   "lng": 4.402722
+  },
+  "'s-gravelandseweg 715|3119xt|schiedam": {
+   "lat": 51.92083,
+   "lng": 4.402719
   }
  }
 }
