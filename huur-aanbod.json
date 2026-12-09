@@ -1,51 +1,108 @@
 {
- "bijgewerkt": "2026-12-09T07:56:01.247Z",
- "laatsteVolledig": "2026-12-09T07:56:01.247Z",
+ "bijgewerkt": "2026-12-09T22:57:14.088Z",
+ "laatsteVolledig": "2026-12-09T22:57:14.088Z",
  "bronnen": {
   "rdam": {
    "naam": "Rdam Makelaars",
    "ok": true,
    "aantal": 67,
-   "tijd": "2026-12-09T07:56:01.247Z"
+   "tijd": "2026-12-09T22:57:14.088Z"
   },
   "riva": {
    "naam": "Riva Rentals",
    "ok": true,
-   "aantal": 58,
-   "tijd": "2026-12-09T07:56:01.247Z"
+   "aantal": 59,
+   "tijd": "2026-12-09T22:57:14.088Z"
   },
   "voorberg": {
    "naam": "Voorberg",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-09T07:56:01.247Z"
+   "tijd": "2026-12-09T22:57:14.088Z"
   },
   "fonzt": {
    "naam": "FONZT",
    "ok": true,
    "aantal": 0,
-   "tijd": "2026-12-09T07:56:01.247Z"
+   "tijd": "2026-12-09T22:57:14.088Z"
   },
   "atta": {
    "naam": "Atta Makelaars",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-09T07:56:01.247Z"
+   "tijd": "2026-12-09T22:57:14.088Z"
   },
   "ikwilhuren": {
    "naam": "Ik wil huren",
    "ok": true,
-   "aantal": 8,
-   "tijd": "2026-12-09T07:56:01.247Z"
+   "aantal": 7,
+   "tijd": "2026-12-09T22:57:14.088Z"
   },
   "woonzeker": {
    "naam": "Woonzeker",
    "ok": true,
-   "aantal": 25,
-   "tijd": "2026-12-09T07:56:01.247Z"
+   "aantal": 23,
+   "tijd": "2026-12-09T22:57:14.088Z"
   }
  },
  "woningen": [
+  {
+   "id": "riva:rivarentals.nl/object/gedempte-zalmhaven-rotterdam-h178262021",
+   "bron": "riva",
+   "bronNaam": "Riva Rentals",
+   "adres": "Gedempte Zalmhaven",
+   "plaats": "Rotterdam",
+   "wijk": "",
+   "postcode": "",
+   "prijs": 2500,
+   "slaapkamers": 2,
+   "kamers": 0,
+   "m2": 104,
+   "type": "",
+   "url": "https://rivarentals.nl/object/gedempte-zalmhaven-rotterdam-h178262021/",
+   "foto": "https://pararius-office-prod.global.ssl.fastly.net/17826/files/photos/export/ecb947d8f0dc01d5d4febde190fce7e3ecbfdd43aeb846afd48224125c7b48de.jpg?width=600",
+   "lat": 51.910758,
+   "lng": 4.479806,
+   "eersteGezien": "2026-12-09T22:57:14.088Z"
+  },
+  {
+   "id": "woonzeker:woonzeker.com/huur/woningen/fazantstraat-154-c",
+   "bron": "woonzeker",
+   "bronNaam": "Woonzeker",
+   "adres": "Fazantstraat 154 C",
+   "plaats": "Rotterdam",
+   "wijk": "",
+   "postcode": "3083 ZR",
+   "prijs": 1400,
+   "slaapkamers": 3,
+   "kamers": 0,
+   "m2": 50,
+   "type": "",
+   "url": "https://woonzeker.com/huur/woningen/fazantstraat-154-c",
+   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/9712320a-630f-4c20-a3a1-0a016cf43e01/db79b03a-913b-4192-a7e9-33b88a9ce089.webp",
+   "lat": 51.8848076,
+   "lng": 4.4736807,
+   "eersteGezien": "2026-12-09T09:04:02.000000Z"
+  },
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/rotterdam-3011xl-15-m-jufferstraat-6cf9adda54d0125b191e004dfb4eefa2",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Jufferstraat 15 M",
+   "plaats": "Rotterdam",
+   "wijk": "",
+   "postcode": "3011XL",
+   "prijs": 1592,
+   "slaapkamers": 2,
+   "kamers": 0,
+   "m2": 66,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/rotterdam-3011xl-15-m-jufferstraat-6cf9adda54d0125b191e004dfb4eefa2/",
+   "foto": "https://d.static.nbo.nl/media/df/df9e8cd8610999f07e3ca427ab57cc13/768x510/thumb.jpg",
+   "lat": 51.916605,
+   "lng": 4.486515,
+   "eersteGezien": "2026-12-08T23:42:02.451Z"
+  },
   {
    "id": "woonzeker:woonzeker.com/huur/woningen/loosduinseweg-593",
    "bron": "woonzeker",
@@ -351,44 +408,6 @@
    "eersteGezien": "2026-12-06T23:54:10.688Z"
   },
   {
-   "id": "ikwilhuren:ikwilhuren.nu/object/rotterdam-3075rs-19-frits-touwstraat-1d11ef7a1fcda99b1ecf830deafb7e9d",
-   "bron": "ikwilhuren",
-   "bronNaam": "Ik wil huren",
-   "adres": "Frits Touwstraat 19",
-   "plaats": "Rotterdam",
-   "wijk": "",
-   "postcode": "3075RS",
-   "prijs": 1485,
-   "slaapkamers": 4,
-   "kamers": 0,
-   "m2": 113,
-   "type": "Appartement",
-   "url": "https://ikwilhuren.nu/object/rotterdam-3075rs-19-frits-touwstraat-1d11ef7a1fcda99b1ecf830deafb7e9d/",
-   "foto": "https://d.static.nbo.nl/media/59/599c64959c7dadd9c01082a56b97cf01/768x510/thumb.jpg",
-   "lat": 51.884174,
-   "lng": 4.502868,
-   "eersteGezien": "2026-12-06T23:15:01.523Z"
-  },
-  {
-   "id": "ikwilhuren:ikwilhuren.nu/object/den-haag-2512bl-1-d-1-paviljoensgracht-3469a44ad64341c31c274cc5e65d41c0",
-   "bron": "ikwilhuren",
-   "bronNaam": "Ik wil huren",
-   "adres": "Paviljoensgracht 1 D-1",
-   "plaats": "Den Haag",
-   "wijk": "",
-   "postcode": "2512BL",
-   "prijs": 1094,
-   "slaapkamers": 1,
-   "kamers": 0,
-   "m2": 59,
-   "type": "Appartement",
-   "url": "https://ikwilhuren.nu/object/den-haag-2512bl-1-d-1-paviljoensgracht-3469a44ad64341c31c274cc5e65d41c0/",
-   "foto": "https://a.static.nbo.nl/media/8c/8c41a76a4704eaa4080551f7f8c74228/768x510/thumb.jpg",
-   "lat": 52.074423,
-   "lng": 4.310788,
-   "eersteGezien": "2026-12-06T23:15:01.523Z"
-  },
-  {
    "id": "ikwilhuren:ikwilhuren.nu/object/alphen-aan-de-rijn-2405wb-84-dr-a-d-sacharovlaan-0992e3abcc6e60b94afc21d7fbb43a77",
    "bron": "ikwilhuren",
    "bronNaam": "Ik wil huren",
@@ -472,7 +491,7 @@
    "plaats": "Rijswijk",
    "wijk": "",
    "postcode": "2282 BC",
-   "prijs": 1650,
+   "prijs": 1700,
    "slaapkamers": 3,
    "kamers": 0,
    "m2": 84,
@@ -557,25 +576,6 @@
    "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/bf363892-4bf1-4149-a8d9-7e4fa5313357/906f6058-b9b6-4c99-9377-ee0c761933fb.webp",
    "lat": 52.0596158,
    "lng": 4.3281714,
-   "eersteGezien": "2026-12-01T09:04:25.000000Z"
-  },
-  {
-   "id": "woonzeker:woonzeker.com/huur/woningen/valkenboslaan-280",
-   "bron": "woonzeker",
-   "bronNaam": "Woonzeker",
-   "adres": "Valkenboslaan 280",
-   "plaats": "Den Haag",
-   "wijk": "",
-   "postcode": "2563 EC",
-   "prijs": 652,
-   "slaapkamers": 1,
-   "kamers": 0,
-   "m2": 27,
-   "type": "",
-   "url": "https://woonzeker.com/huur/woningen/valkenboslaan-280",
-   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/3fb9fa2f-77ca-45c2-bb33-a1e6c5cb7fcb/1b0bf5ae-05ea-4a4f-9c71-34440affedff.webp",
-   "lat": 52.0708636,
-   "lng": 4.2757788,
    "eersteGezien": "2026-12-01T09:04:25.000000Z"
   },
   {
@@ -1622,25 +1622,6 @@
    "lat": 52.063168,
    "lng": 4.3295425,
    "eersteGezien": "2026-11-30T11:04:03.000000Z"
-  },
-  {
-   "id": "woonzeker:woonzeker.com/huur/woningen/paul-krugerlaan-19-b",
-   "bron": "woonzeker",
-   "bronNaam": "Woonzeker",
-   "adres": "Paul Krugerlaan 19 B",
-   "plaats": "Den Haag",
-   "wijk": "",
-   "postcode": "2571 HA",
-   "prijs": 850,
-   "slaapkamers": 1,
-   "kamers": 0,
-   "m2": 32,
-   "type": "",
-   "url": "https://woonzeker.com/huur/woningen/paul-krugerlaan-19-b",
-   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/33f01055-2ec6-4276-b1f6-933ceb5e7bd7/e9719993-5b3b-4b05-8a9a-90864a0216a6.webp",
-   "lat": 52.070427,
-   "lng": 4.2853574,
-   "eersteGezien": "2026-11-26T17:04:08.000000Z"
   },
   {
    "id": "woonzeker:woonzeker.com/huur/woningen/steenlaan-103",
@@ -3011,25 +2992,6 @@
    "eersteGezien": "2026-11-04T17:05:26.000000Z"
   },
   {
-   "id": "woonzeker:woonzeker.com/huur/woningen/luzacstraat-9-a01",
-   "bron": "woonzeker",
-   "bronNaam": "Woonzeker",
-   "adres": "Luzacstraat 9 A01",
-   "plaats": "Rotterdam",
-   "wijk": "",
-   "postcode": "3038 VT",
-   "prijs": 1212,
-   "slaapkamers": 1,
-   "kamers": 0,
-   "m2": 73,
-   "type": "",
-   "url": "https://woonzeker.com/huur/woningen/luzacstraat-9-a01",
-   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/b02f7a21-a080-4204-911c-4da7d8051cef/fc024751-caa7-4d35-9418-3782b811ff5e.webp",
-   "lat": 51.9349202,
-   "lng": 4.4624051,
-   "eersteGezien": "2026-11-04T17:05:20.000000Z"
-  },
-  {
    "id": "woonzeker:woonzeker.com/huur/woningen/verboomstraat-35-b",
    "bron": "woonzeker",
    "bronNaam": "Woonzeker",
@@ -3576,6 +3538,10 @@
   "maanplein 147 a|2516ck|den haag": {
    "lat": 52.06669,
    "lng": 4.350987
+  },
+  "jufferstraat 15 m|3011xl|rotterdam": {
+   "lat": 51.916605,
+   "lng": 4.486515
   }
  }
 }
