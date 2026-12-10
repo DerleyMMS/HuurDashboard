@@ -1,48 +1,48 @@
 {
- "bijgewerkt": "2026-12-09T22:57:14.088Z",
- "laatsteVolledig": "2026-12-09T22:57:14.088Z",
+ "bijgewerkt": "2026-12-10T10:59:57.214Z",
+ "laatsteVolledig": "2026-12-10T10:59:57.214Z",
  "bronnen": {
   "rdam": {
    "naam": "Rdam Makelaars",
    "ok": true,
    "aantal": 67,
-   "tijd": "2026-12-09T22:57:14.088Z"
+   "tijd": "2026-12-10T10:59:57.214Z"
   },
   "riva": {
    "naam": "Riva Rentals",
    "ok": true,
-   "aantal": 59,
-   "tijd": "2026-12-09T22:57:14.088Z"
+   "aantal": 58,
+   "tijd": "2026-12-10T10:59:57.214Z"
   },
   "voorberg": {
    "naam": "Voorberg",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-09T22:57:14.088Z"
+   "tijd": "2026-12-10T10:59:57.214Z"
   },
   "fonzt": {
    "naam": "FONZT",
    "ok": true,
    "aantal": 0,
-   "tijd": "2026-12-09T22:57:14.088Z"
+   "tijd": "2026-12-10T10:59:57.214Z"
   },
   "atta": {
    "naam": "Atta Makelaars",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-09T22:57:14.088Z"
+   "tijd": "2026-12-10T10:59:57.214Z"
   },
   "ikwilhuren": {
    "naam": "Ik wil huren",
    "ok": true,
    "aantal": 7,
-   "tijd": "2026-12-09T22:57:14.088Z"
+   "tijd": "2026-12-10T10:59:57.214Z"
   },
   "woonzeker": {
    "naam": "Woonzeker",
    "ok": true,
    "aantal": 23,
-   "tijd": "2026-12-09T22:57:14.088Z"
+   "tijd": "2026-12-10T10:59:57.214Z"
   }
  },
  "woningen": [
@@ -250,7 +250,7 @@
    "m2": 74,
    "type": "",
    "url": "https://woonzeker.com/huur/woningen/henri-polakstraat-156",
-   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/10f82bbe-d585-4fdc-a0cf-962c30cf0176/8e4e9b42-389f-4515-b3b4-4ffdf8dd1554.webp",
+   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/e415b373-ff56-45f2-a873-4c4b494c9d87/8919bcf5-7d80-4efc-8a95-fb8b2ae1c57f.webp",
    "lat": 51.7894397,
    "lng": 4.6651812,
    "eersteGezien": "2026-12-08T13:04:34.000000Z"
@@ -633,25 +633,6 @@
    "foto": "https://pararius-office-prod.global.ssl.fastly.net/17826/files/photos/export/53902553.1771896669-66.jpg?width=600",
    "lat": 51.907174,
    "lng": 4.489842,
-   "eersteGezien": "2026-11-30T13:02:07.557Z"
-  },
-  {
-   "id": "riva:rivarentals.nl/object/provenierssingel-rotterdam-h178260824",
-   "bron": "riva",
-   "bronNaam": "Riva Rentals",
-   "adres": "Provenierssingel",
-   "plaats": "Rotterdam",
-   "wijk": "",
-   "postcode": "",
-   "prijs": 1650,
-   "slaapkamers": 1,
-   "kamers": 0,
-   "m2": 70,
-   "type": "",
-   "url": "https://rivarentals.nl/object/provenierssingel-rotterdam-h178260824/",
-   "foto": "https://pararius-office-prod.global.ssl.fastly.net/17826/files/photos/export/53903304.1771895451-328.jpg?width=600",
-   "lat": 51.927506,
-   "lng": 4.471485,
    "eersteGezien": "2026-11-30T13:02:07.557Z"
   },
   {
