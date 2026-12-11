@@ -1,51 +1,165 @@
 {
- "bijgewerkt": "2026-12-10T10:59:57.214Z",
- "laatsteVolledig": "2026-12-10T10:59:57.214Z",
+ "bijgewerkt": "2026-12-11T04:13:14.849Z",
+ "laatsteVolledig": "2026-12-11T04:13:14.849Z",
  "bronnen": {
   "rdam": {
    "naam": "Rdam Makelaars",
    "ok": true,
    "aantal": 67,
-   "tijd": "2026-12-10T10:59:57.214Z"
+   "tijd": "2026-12-11T04:13:14.849Z"
   },
   "riva": {
    "naam": "Riva Rentals",
    "ok": true,
    "aantal": 58,
-   "tijd": "2026-12-10T10:59:57.214Z"
+   "tijd": "2026-12-11T04:13:14.849Z"
   },
   "voorberg": {
    "naam": "Voorberg",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-10T10:59:57.214Z"
+   "tijd": "2026-12-11T04:13:14.849Z"
   },
   "fonzt": {
    "naam": "FONZT",
    "ok": true,
    "aantal": 0,
-   "tijd": "2026-12-10T10:59:57.214Z"
+   "tijd": "2026-12-11T04:13:14.849Z"
   },
   "atta": {
    "naam": "Atta Makelaars",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-10T10:59:57.214Z"
+   "tijd": "2026-12-11T04:13:14.849Z"
   },
   "ikwilhuren": {
    "naam": "Ik wil huren",
    "ok": true,
-   "aantal": 7,
-   "tijd": "2026-12-10T10:59:57.214Z"
+   "aantal": 9,
+   "tijd": "2026-12-11T04:13:14.849Z"
   },
   "woonzeker": {
    "naam": "Woonzeker",
    "ok": true,
    "aantal": 23,
-   "tijd": "2026-12-10T10:59:57.214Z"
+   "tijd": "2026-12-11T04:13:14.849Z"
   }
  },
  "woningen": [
+  {
+   "id": "woonzeker:woonzeker.com/huur/woningen/regentesselaan-335-b",
+   "bron": "woonzeker",
+   "bronNaam": "Woonzeker",
+   "adres": "Regentesselaan 335 B",
+   "plaats": "Den Haag",
+   "wijk": "",
+   "postcode": "2562 EC",
+   "prijs": 1043,
+   "slaapkamers": 1,
+   "kamers": 0,
+   "m2": 30,
+   "type": "",
+   "url": "https://woonzeker.com/huur/woningen/regentesselaan-335-b",
+   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/449a6ada-8caf-4d26-b4a0-c26e6488a367/88cb56eb-1459-415f-8646-be01dfb37c98.webp",
+   "lat": 52.0718743,
+   "lng": 4.2841268,
+   "eersteGezien": "2026-12-10T17:04:24.000000Z"
+  },
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/alphen-aan-de-rijn-2405wb-378-dr-a-d-sacharovlaan-57aeecaaa6ff9ff28f95e3af0a23d1fb",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Dr. A.d. Sacharovlaan 378",
+   "plaats": "Alphen Aan De Rijn",
+   "wijk": "",
+   "postcode": "2405WB",
+   "prijs": 1547,
+   "slaapkamers": 0,
+   "kamers": 0,
+   "m2": 86,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/alphen-aan-de-rijn-2405wb-378-dr-a-d-sacharovlaan-57aeecaaa6ff9ff28f95e3af0a23d1fb/",
+   "foto": "https://b.static.nbo.nl/media/68/683f97d7bd3d18322d848295490df059/768x510/thumb.jpg",
+   "lat": 52.127652,
+   "lng": 4.655036,
+   "eersteGezien": "2026-12-09T23:43:39.167Z"
+  },
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/delft-2611dh-16-zuiderstraat-e3d86b8ec596e560a8f3ee9c128c37df",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Zuiderstraat 16",
+   "plaats": "Delft",
+   "wijk": "",
+   "postcode": "2611DH",
+   "prijs": 1123,
+   "slaapkamers": 1,
+   "kamers": 0,
+   "m2": 58,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/delft-2611dh-16-zuiderstraat-e3d86b8ec596e560a8f3ee9c128c37df/",
+   "foto": "https://b.static.nbo.nl/media/8f/8f94c1177668419764ec89d45b2ec19f/768x510/thumb.jpg",
+   "lat": 52.009533,
+   "lng": 4.364907,
+   "eersteGezien": "2026-12-09T23:43:37.891Z"
+  },
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/den-haag-2517sc-12-q-verhulstplein-c6138b4947447f281aeee3e790e2c0ba",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Verhulstplein 12 Q",
+   "plaats": "Den Haag",
+   "wijk": "",
+   "postcode": "2517SC",
+   "prijs": 1906,
+   "slaapkamers": 3,
+   "kamers": 0,
+   "m2": 115,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/den-haag-2517sc-12-q-verhulstplein-c6138b4947447f281aeee3e790e2c0ba/",
+   "foto": "https://c.static.nbo.nl/media/a6/a6f55601ec7111c57a9dedef37631a75/768x510/thumb.jpg",
+   "lat": 52.085102,
+   "lng": 4.274656,
+   "eersteGezien": "2026-12-09T23:43:37.891Z"
+  },
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/alphen-aan-de-rijn-2405wb-376-dr-a-d-sacharovlaan-05f71f211fa4e2b32621a0444ca0c455",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Dr. A.d. Sacharovlaan 376",
+   "plaats": "Alphen Aan De Rijn",
+   "wijk": "",
+   "postcode": "2405WB",
+   "prijs": 1662,
+   "slaapkamers": 2,
+   "kamers": 0,
+   "m2": 92,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/alphen-aan-de-rijn-2405wb-376-dr-a-d-sacharovlaan-05f71f211fa4e2b32621a0444ca0c455/",
+   "foto": "https://a.static.nbo.nl/media/3d/3d453c80ab8deedd0a14ef40c3fb45d2/768x510/thumb.jpg",
+   "lat": 52.12767,
+   "lng": 4.65501,
+   "eersteGezien": "2026-12-09T23:43:37.891Z"
+  },
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/berkel-en-rodenrijs-2652cp-234-rivierenstraat-e4bf740157dbc1d3258249c46b50ea02",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Rivierenstraat 234",
+   "plaats": "Berkel En Rodenrijs",
+   "wijk": "",
+   "postcode": "2652CP",
+   "prijs": 1186,
+   "slaapkamers": 2,
+   "kamers": 0,
+   "m2": 76,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/berkel-en-rodenrijs-2652cp-234-rivierenstraat-e4bf740157dbc1d3258249c46b50ea02/",
+   "foto": "https://a.static.nbo.nl/media/08/0859413a608a7bc446645e0f79433627/768x510/thumb.jpg",
+   "lat": 51.998957,
+   "lng": 4.469104,
+   "eersteGezien": "2026-12-09T23:43:37.891Z"
+  },
   {
    "id": "riva:rivarentals.nl/object/gedempte-zalmhaven-rotterdam-h178262021",
    "bron": "riva",
@@ -275,25 +389,6 @@
    "eersteGezien": "2026-12-08T12:25:59.013Z"
   },
   {
-   "id": "ikwilhuren:ikwilhuren.nu/object/rotterdam-3011wk-77-b-wijnhaven-6ca86ef7c6e1b4b522ded4932c361a0c",
-   "bron": "ikwilhuren",
-   "bronNaam": "Ik wil huren",
-   "adres": "Wijnhaven 77 B",
-   "plaats": "Rotterdam",
-   "wijk": "",
-   "postcode": "3011WK",
-   "prijs": 1900,
-   "slaapkamers": 2,
-   "kamers": 0,
-   "m2": 82,
-   "type": "Appartement",
-   "url": "https://ikwilhuren.nu/object/rotterdam-3011wk-77-b-wijnhaven-6ca86ef7c6e1b4b522ded4932c361a0c/",
-   "foto": "https://d.static.nbo.nl/media/c6/c6ddff6a24d45c38779ff8d3a3fa6556/768x510/thumb.jpg",
-   "lat": 51.917683,
-   "lng": 4.486298,
-   "eersteGezien": "2026-12-07T23:34:48.838Z"
-  },
-  {
    "id": "ikwilhuren:ikwilhuren.nu/object/den-haag-2516ck-147-a-maanplein-664ec15af16d2817271750d12e3b5dbd",
    "bron": "ikwilhuren",
    "bronNaam": "Ik wil huren",
@@ -332,44 +427,6 @@
    "eersteGezien": "2026-12-07T12:06:52.006Z"
   },
   {
-   "id": "woonzeker:woonzeker.com/huur/woningen/regentesselaan-183-e",
-   "bron": "woonzeker",
-   "bronNaam": "Woonzeker",
-   "adres": "Regentesselaan 183 E",
-   "plaats": "Den Haag",
-   "wijk": "",
-   "postcode": "2562 CX",
-   "prijs": 644,
-   "slaapkamers": 1,
-   "kamers": 0,
-   "m2": 21,
-   "type": "",
-   "url": "https://woonzeker.com/huur/woningen/regentesselaan-183-e",
-   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/edda585c-5f85-48e0-ad5f-b28ac8059fc5/ea6a656e-eabf-4c7c-b92a-23275e5cc3d7.webp",
-   "lat": 52.0747898,
-   "lng": 4.2831644,
-   "eersteGezien": "2026-12-07T12:04:04.000000Z"
-  },
-  {
-   "id": "ikwilhuren:ikwilhuren.nu/object/schiedam-3119xt-715-s-gravelandseweg-1c14286a485243f167d4977f8a19417e",
-   "bron": "ikwilhuren",
-   "bronNaam": "Ik wil huren",
-   "adres": "'s-gravelandseweg 715",
-   "plaats": "Schiedam",
-   "wijk": "",
-   "postcode": "3119XT",
-   "prijs": 1153,
-   "slaapkamers": 1,
-   "kamers": 0,
-   "m2": 68,
-   "type": "Appartement",
-   "url": "https://ikwilhuren.nu/object/schiedam-3119xt-715-s-gravelandseweg-1c14286a485243f167d4977f8a19417e/",
-   "foto": "https://b.static.nbo.nl/media/08/083f3544e70a20014f5fe5978997438a/768x510/thumb.jpg",
-   "lat": 51.92083,
-   "lng": 4.402719,
-   "eersteGezien": "2026-12-06T23:56:17.490Z"
-  },
-  {
    "id": "ikwilhuren:ikwilhuren.nu/object/rotterdam-3015gm-325-karl-weisbardstraat-a3c734e74c12bd6a36ba3f9a6ed00d7e",
    "bron": "ikwilhuren",
    "bronNaam": "Ik wil huren",
@@ -386,25 +443,6 @@
    "foto": "https://d.static.nbo.nl/media/ae/aef4290080e8fe366bcf9031c377d80b/768x510/thumb.jpg",
    "lat": 51.90876,
    "lng": 4.464822,
-   "eersteGezien": "2026-12-06T23:54:10.688Z"
-  },
-  {
-   "id": "ikwilhuren:ikwilhuren.nu/object/schiedam-3119xt-669-s-gravelandseweg-33e63ba42b177f81dedca384a3725aee",
-   "bron": "ikwilhuren",
-   "bronNaam": "Ik wil huren",
-   "adres": "'s-gravelandseweg 669",
-   "plaats": "Schiedam",
-   "wijk": "",
-   "postcode": "3119XT",
-   "prijs": 1415,
-   "slaapkamers": 1,
-   "kamers": 0,
-   "m2": 69,
-   "type": "Appartement",
-   "url": "https://ikwilhuren.nu/object/schiedam-3119xt-669-s-gravelandseweg-33e63ba42b177f81dedca384a3725aee/",
-   "foto": "https://c.static.nbo.nl/media/0a/0adb70bd989fb2d018316534ec889961/768x510/thumb.jpg",
-   "lat": 51.920827,
-   "lng": 4.402722,
    "eersteGezien": "2026-12-06T23:54:10.688Z"
   },
   {
@@ -577,6 +615,25 @@
    "lat": 52.0596158,
    "lng": 4.3281714,
    "eersteGezien": "2026-12-01T09:04:25.000000Z"
+  },
+  {
+   "id": "woonzeker:woonzeker.com/huur/woningen/obrechtstraat-197",
+   "bron": "woonzeker",
+   "bronNaam": "Woonzeker",
+   "adres": "Obrechtstraat 197",
+   "plaats": "'s-Gravenhage",
+   "wijk": "",
+   "postcode": "2517 TV",
+   "prijs": 2310,
+   "slaapkamers": 2,
+   "kamers": 0,
+   "m2": 73,
+   "type": "",
+   "url": "https://woonzeker.com/huur/woningen/obrechtstraat-197",
+   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/e2a4594d-8711-4ac8-a9a3-b3d825f654ae/9a244fa6-02f0-4095-96c8-c6a1546055b4.webp",
+   "lat": 52.0819035,
+   "lng": 4.2820673,
+   "eersteGezien": "2026-11-30T15:04:03.000000Z"
   },
   {
    "id": "riva:rivarentals.nl/object/breitnerstraat-rotterdam-h178260494",
@@ -1641,25 +1698,6 @@
    "lat": 52.0846671,
    "lng": 4.3120623,
    "eersteGezien": "2026-11-26T16:04:06.000000Z"
-  },
-  {
-   "id": "woonzeker:woonzeker.com/huur/woningen/beukelsdijk-16-c",
-   "bron": "woonzeker",
-   "bronNaam": "Woonzeker",
-   "adres": "Beukelsdijk 16 C",
-   "plaats": "Rotterdam",
-   "wijk": "",
-   "postcode": "3021 AG",
-   "prijs": 1860,
-   "slaapkamers": 1,
-   "kamers": 0,
-   "m2": 77,
-   "type": "",
-   "url": "https://woonzeker.com/huur/woningen/beukelsdijk-16-c",
-   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/84f1bbe7-930c-4e2c-9d3b-290e065aa983/5a8b5bb4-ae51-4281-a0d7-76fb007441f7.webp",
-   "lat": 51.9216255,
-   "lng": 4.4591179,
-   "eersteGezien": "2026-11-23T17:04:39.000000Z"
   },
   {
    "id": "rdam:rdammakelaars.nl/property/goereesestraat-63c",
@@ -3523,6 +3561,26 @@
   "jufferstraat 15 m|3011xl|rotterdam": {
    "lat": 51.916605,
    "lng": 4.486515
+  },
+  "dr. a.d. sacharovlaan 378|2405wb|alphen aan de rijn": {
+   "lat": 52.127652,
+   "lng": 4.655036
+  },
+  "zuiderstraat 16|2611dh|delft": {
+   "lat": 52.009533,
+   "lng": 4.364907
+  },
+  "verhulstplein 12 q|2517sc|den haag": {
+   "lat": 52.085102,
+   "lng": 4.274656
+  },
+  "dr. a.d. sacharovlaan 376|2405wb|alphen aan de rijn": {
+   "lat": 52.12767,
+   "lng": 4.65501
+  },
+  "rivierenstraat 234|2652cp|berkel en rodenrijs": {
+   "lat": 51.998957,
+   "lng": 4.469104
   }
  }
 }
