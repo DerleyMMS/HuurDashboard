@@ -1,51 +1,70 @@
 {
- "bijgewerkt": "2026-12-15T21:55:58.362Z",
- "laatsteVolledig": "2026-12-15T21:55:58.362Z",
+ "bijgewerkt": "2026-12-16T09:40:01.250Z",
+ "laatsteVolledig": "2026-12-16T09:40:01.250Z",
  "bronnen": {
   "rdam": {
    "naam": "Rdam Makelaars",
    "ok": true,
    "aantal": 67,
-   "tijd": "2026-12-15T21:55:58.362Z"
+   "tijd": "2026-12-16T09:40:01.250Z"
   },
   "riva": {
    "naam": "Riva Rentals",
    "ok": true,
    "aantal": 59,
-   "tijd": "2026-12-15T21:55:58.362Z"
+   "tijd": "2026-12-16T09:40:01.250Z"
   },
   "voorberg": {
    "naam": "Voorberg",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-15T21:55:58.362Z"
+   "tijd": "2026-12-16T09:40:01.250Z"
   },
   "fonzt": {
    "naam": "FONZT",
    "ok": true,
    "aantal": 0,
-   "tijd": "2026-12-15T21:55:58.362Z"
+   "tijd": "2026-12-16T09:40:01.250Z"
   },
   "atta": {
    "naam": "Atta Makelaars",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-15T21:55:58.362Z"
+   "tijd": "2026-12-16T09:40:01.250Z"
   },
   "ikwilhuren": {
    "naam": "Ik wil huren",
    "ok": true,
    "aantal": 2,
-   "tijd": "2026-12-15T21:55:58.362Z"
+   "tijd": "2026-12-16T09:40:01.250Z"
   },
   "woonzeker": {
    "naam": "Woonzeker",
    "ok": true,
-   "aantal": 27,
-   "tijd": "2026-12-15T21:55:58.362Z"
+   "aantal": 24,
+   "tijd": "2026-12-16T09:40:01.250Z"
   }
  },
  "woningen": [
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/den-haag-2511dk-539-turfhaven-8a4473ad11b8ad02974736d7fac33550",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Turfhaven 539",
+   "plaats": "Den Haag",
+   "wijk": "",
+   "postcode": "2511DK",
+   "prijs": 1799,
+   "slaapkamers": 2,
+   "kamers": 0,
+   "m2": 79,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/den-haag-2511dk-539-turfhaven-8a4473ad11b8ad02974736d7fac33550/",
+   "foto": "https://b.static.nbo.nl/media/b9/b94ab9da1b96dadf535da7a2bb56a9c2/768x510/thumb.jpg",
+   "lat": 52.077855,
+   "lng": 4.31916,
+   "eersteGezien": "2026-12-15T23:11:02.913Z"
+  },
   {
    "id": "riva:rivarentals.nl/object/provenierssingel-rotterdam-h178262261",
    "bron": "riva",
@@ -102,25 +121,6 @@
    "lat": 51.928265,
    "lng": 4.486501,
    "eersteGezien": "2026-12-15T02:26:10.104Z"
-  },
-  {
-   "id": "ikwilhuren:ikwilhuren.nu/object/zoetermeer-2729jb-31-hodenpijlstraat-20d3ed6d18f03a74ba273eec4128010c",
-   "bron": "ikwilhuren",
-   "bronNaam": "Ik wil huren",
-   "adres": "Hodenpijlstraat 31",
-   "plaats": "Zoetermeer",
-   "wijk": "",
-   "postcode": "2729JB",
-   "prijs": 1321,
-   "slaapkamers": 3,
-   "kamers": 0,
-   "m2": 124,
-   "type": "Appartement",
-   "url": "https://ikwilhuren.nu/object/zoetermeer-2729jb-31-hodenpijlstraat-20d3ed6d18f03a74ba273eec4128010c/",
-   "foto": "https://a.static.nbo.nl/media/34/34cbbf1527f57b104180bc9ce1b7c79c/768x510/thumb.jpg",
-   "lat": 52.065997,
-   "lng": 4.534607,
-   "eersteGezien": "2026-12-14T23:07:01.148Z"
   },
   {
    "id": "ikwilhuren:ikwilhuren.nu/object/hendrik-ido-ambacht-3343de-1-ronnerstraat-henriette-6cd0953a2a4062b116d02dc8d1bb0319",
@@ -541,25 +541,6 @@
    "eersteGezien": "2026-12-08T14:04:38.000000Z"
   },
   {
-   "id": "woonzeker:woonzeker.com/huur/woningen/randweg-53-a",
-   "bron": "woonzeker",
-   "bronNaam": "Woonzeker",
-   "adres": "Randweg 53 A",
-   "plaats": "Rotterdam",
-   "wijk": "",
-   "postcode": "3074 BJ",
-   "prijs": 1988,
-   "slaapkamers": 5,
-   "kamers": 0,
-   "m2": 96,
-   "type": "",
-   "url": "https://woonzeker.com/huur/woningen/randweg-53-a",
-   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/3d753566-93ab-492f-94fd-f3281b41e390/81d75b81-5724-4863-b264-5d1470b0283a.webp",
-   "lat": 51.8922088,
-   "lng": 4.5114033,
-   "eersteGezien": "2026-12-08T14:04:36.000000Z"
-  },
-  {
    "id": "woonzeker:woonzeker.com/huur/woningen/henri-polakstraat-156",
    "bron": "woonzeker",
    "bronNaam": "Woonzeker",
@@ -633,25 +614,6 @@
    "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/1dad540a-98e4-4263-ba00-f5ee9bd6be84/03793d8d-3acd-49a1-88d3-cfd1c9b84179.webp",
    "lat": 52.0916995,
    "lng": 4.2753472,
-   "eersteGezien": "2026-12-04T14:04:30.000000Z"
-  },
-  {
-   "id": "woonzeker:woonzeker.com/huur/woningen/de-heemstraat-192",
-   "bron": "woonzeker",
-   "bronNaam": "Woonzeker",
-   "adres": "De Heemstraat 192",
-   "plaats": "Den Haag",
-   "wijk": "",
-   "postcode": "2525 EP",
-   "prijs": 1396,
-   "slaapkamers": 4,
-   "kamers": 0,
-   "m2": 87,
-   "type": "",
-   "url": "https://woonzeker.com/huur/woningen/de-heemstraat-192",
-   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/13f3f9ee-7c86-4353-85de-7a23373c1233/81636ca6-3a67-411b-a9dc-d3d87f20d647.webp",
-   "lat": 52.0655225,
-   "lng": 4.2992417,
    "eersteGezien": "2026-12-04T14:04:30.000000Z"
   },
   {
@@ -729,25 +691,6 @@
    "lat": 51.900705,
    "lng": 4.508417,
    "eersteGezien": "2026-12-01T21:58:13.806Z"
-  },
-  {
-   "id": "woonzeker:woonzeker.com/huur/woningen/oudemansstraat-341",
-   "bron": "woonzeker",
-   "bronNaam": "Woonzeker",
-   "adres": "Oudemansstraat 341",
-   "plaats": "'s-Gravenhage",
-   "wijk": "",
-   "postcode": "2522 SX",
-   "prijs": 1330,
-   "slaapkamers": 3,
-   "kamers": 0,
-   "m2": 73,
-   "type": "",
-   "url": "https://woonzeker.com/huur/woningen/oudemansstraat-341",
-   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/bf363892-4bf1-4149-a8d9-7e4fa5313357/906f6058-b9b6-4c99-9377-ee0c761933fb.webp",
-   "lat": 52.0596158,
-   "lng": 4.3281714,
-   "eersteGezien": "2026-12-01T09:04:25.000000Z"
   },
   {
    "id": "riva:rivarentals.nl/object/breitnerstraat-rotterdam-h178260494",
@@ -890,7 +833,7 @@
    "plaats": "Rotterdam",
    "wijk": "",
    "postcode": "",
-   "prijs": 2850,
+   "prijs": 2500,
    "slaapkamers": 2,
    "kamers": 0,
    "m2": 88,
@@ -3603,6 +3546,10 @@
   "ronnerstraat, henriette 1|3343de|hendrik-ido-ambacht": {
    "lat": 51.840508,
    "lng": 4.642332
+  },
+  "turfhaven 539|2511dk|den haag": {
+   "lat": 52.077855,
+   "lng": 4.31916
   }
  }
 }
