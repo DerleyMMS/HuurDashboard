@@ -1,51 +1,184 @@
 {
- "bijgewerkt": "2026-12-16T09:40:01.250Z",
- "laatsteVolledig": "2026-12-16T09:40:01.250Z",
+ "bijgewerkt": "2026-12-16T19:38:49.605Z",
+ "laatsteVolledig": "2026-12-16T19:38:49.605Z",
  "bronnen": {
   "rdam": {
    "naam": "Rdam Makelaars",
    "ok": true,
    "aantal": 67,
-   "tijd": "2026-12-16T09:40:01.250Z"
+   "tijd": "2026-12-16T19:38:49.605Z"
   },
   "riva": {
    "naam": "Riva Rentals",
    "ok": true,
    "aantal": 59,
-   "tijd": "2026-12-16T09:40:01.250Z"
+   "tijd": "2026-12-16T19:38:49.605Z"
   },
   "voorberg": {
    "naam": "Voorberg",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-16T09:40:01.250Z"
+   "tijd": "2026-12-16T19:38:49.605Z"
   },
   "fonzt": {
    "naam": "FONZT",
    "ok": true,
    "aantal": 0,
-   "tijd": "2026-12-16T09:40:01.250Z"
+   "tijd": "2026-12-16T19:38:49.605Z"
   },
   "atta": {
    "naam": "Atta Makelaars",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-16T09:40:01.250Z"
+   "tijd": "2026-12-16T19:38:49.605Z"
   },
   "ikwilhuren": {
    "naam": "Ik wil huren",
    "ok": true,
-   "aantal": 2,
-   "tijd": "2026-12-16T09:40:01.250Z"
+   "aantal": 12,
+   "tijd": "2026-12-16T19:38:49.605Z"
   },
   "woonzeker": {
    "naam": "Woonzeker",
    "ok": true,
-   "aantal": 24,
-   "tijd": "2026-12-16T09:40:01.250Z"
+   "aantal": 22,
+   "tijd": "2026-12-16T19:38:49.605Z"
   }
  },
  "woningen": [
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/den-haag-2516ck-147-a-maanplein-664ec15af16d2817271750d12e3b5dbd",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Maanplein 147 A",
+   "plaats": "Den Haag",
+   "wijk": "",
+   "postcode": "2516CK",
+   "prijs": 1492,
+   "slaapkamers": 0,
+   "kamers": 0,
+   "m2": 85,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/den-haag-2516ck-147-a-maanplein-664ec15af16d2817271750d12e3b5dbd/",
+   "foto": "https://a.static.nbo.nl/media/f5/f5ed21676209fbd656c293661e0a0dc8/768x510/thumb.jpg",
+   "lat": 52.06669,
+   "lng": 4.350987,
+   "eersteGezien": "2026-12-16T19:38:49.605Z"
+  },
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/rotterdam-3015gm-325-karl-weisbardstraat-a3c734e74c12bd6a36ba3f9a6ed00d7e",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Karl Weisbardstraat 325",
+   "plaats": "Rotterdam",
+   "wijk": "",
+   "postcode": "3015GM",
+   "prijs": 1598,
+   "slaapkamers": 1,
+   "kamers": 0,
+   "m2": 65,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/rotterdam-3015gm-325-karl-weisbardstraat-a3c734e74c12bd6a36ba3f9a6ed00d7e/",
+   "foto": "https://d.static.nbo.nl/media/ae/aef4290080e8fe366bcf9031c377d80b/768x510/thumb.jpg",
+   "lat": 51.90876,
+   "lng": 4.464822,
+   "eersteGezien": "2026-12-16T19:38:49.605Z"
+  },
+  {
+   "id": "woonzeker:woonzeker.com/huur/woningen/beijerlandselaan-20-b01",
+   "bron": "woonzeker",
+   "bronNaam": "Woonzeker",
+   "adres": "Beijerlandselaan 20 B01",
+   "plaats": "Rotterdam",
+   "wijk": "",
+   "postcode": "3074 EJ",
+   "prijs": 1119,
+   "slaapkamers": 2,
+   "kamers": 0,
+   "m2": 67,
+   "type": "",
+   "url": "https://woonzeker.com/huur/woningen/beijerlandselaan-20-b01",
+   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/286b63fa-bf85-4077-bf13-b3f33ccbf83c/b773f56b-6cc4-414b-8d13-322ba494d21a.webp",
+   "lat": 51.8985437,
+   "lng": 4.5109687,
+   "eersteGezien": "2026-12-16T15:04:32.000000Z"
+  },
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/rotterdam-3015gm-161-karl-weisbardstraat-66d456b0d95b8ebb1e5d96264b5cf363",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Karl Weisbardstraat 161",
+   "plaats": "Rotterdam",
+   "wijk": "",
+   "postcode": "3015GM",
+   "prijs": 1488,
+   "slaapkamers": 0,
+   "kamers": 0,
+   "m2": 61,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/rotterdam-3015gm-161-karl-weisbardstraat-66d456b0d95b8ebb1e5d96264b5cf363/",
+   "foto": "https://b.static.nbo.nl/media/75/75a0d0f01d7181e3b68a61258b2dc329/768x510/thumb.jpg",
+   "lat": 51.909641,
+   "lng": 4.464233,
+   "eersteGezien": "2026-12-15T23:41:39.994Z"
+  },
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/rotterdam-3031ep-511-oostplein-fa27c546342dd721561eefdfb13a12e2",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Oostplein 511",
+   "plaats": "Rotterdam",
+   "wijk": "",
+   "postcode": "3031EP",
+   "prijs": 1742,
+   "slaapkamers": 3,
+   "kamers": 0,
+   "m2": 132,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/rotterdam-3031ep-511-oostplein-fa27c546342dd721561eefdfb13a12e2/",
+   "foto": "https://d.static.nbo.nl/media/4a/4acc76dbb8107ca672836e8e129770f7/768x510/thumb.jpg",
+   "lat": 51.924018,
+   "lng": 4.496463,
+   "eersteGezien": "2026-12-15T23:41:39.994Z"
+  },
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/rotterdam-3012ah-24-e-van-oldenbarneveltplaats-3adf2afcbba177330491555e68c34856",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Van Oldenbarneveltplaats 24 E",
+   "plaats": "Rotterdam",
+   "wijk": "",
+   "postcode": "3012AH",
+   "prijs": 2045,
+   "slaapkamers": 2,
+   "kamers": 0,
+   "m2": 111,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/rotterdam-3012ah-24-e-van-oldenbarneveltplaats-3adf2afcbba177330491555e68c34856/",
+   "foto": "https://d.static.nbo.nl/media/ed/eddfeeb0ea4e78e9268b8f4d5b786fa2/768x510/thumb.jpg",
+   "lat": 51.91955,
+   "lng": 4.478446,
+   "eersteGezien": "2026-12-15T23:41:39.994Z"
+  },
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/delft-2624gd-86-delflandplein-c657a8277f29348f395f9a7a33df9c3d",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Delflandplein 86",
+   "plaats": "Delft",
+   "wijk": "",
+   "postcode": "2624GD",
+   "prijs": 1002,
+   "slaapkamers": 0,
+   "kamers": 0,
+   "m2": 42,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/delft-2624gd-86-delflandplein-c657a8277f29348f395f9a7a33df9c3d/",
+   "foto": "https://d.static.nbo.nl/media/ee/eef9281383d7cfe713c68129a2b104ef/768x510/thumb.jpg",
+   "lat": 51.996632,
+   "lng": 4.353812,
+   "eersteGezien": "2026-12-15T23:41:38.678Z"
+  },
   {
    "id": "ikwilhuren:ikwilhuren.nu/object/den-haag-2511dk-539-turfhaven-8a4473ad11b8ad02974736d7fac33550",
    "bron": "ikwilhuren",
@@ -73,7 +206,7 @@
    "plaats": "Rotterdam",
    "wijk": "",
    "postcode": "",
-   "prijs": 1995,
+   "prijs": 1750,
    "slaapkamers": 1,
    "kamers": 0,
    "m2": 55,
@@ -121,6 +254,44 @@
    "lat": 51.928265,
    "lng": 4.486501,
    "eersteGezien": "2026-12-15T02:26:10.104Z"
+  },
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/den-haag-2517sc-16-q-verhulstplein-9017a70b3916e1edee8c3bb90806ce64",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Verhulstplein 16 Q",
+   "plaats": "Den Haag",
+   "wijk": "",
+   "postcode": "2517SC",
+   "prijs": 1425,
+   "slaapkamers": 2,
+   "kamers": 0,
+   "m2": 78,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/den-haag-2517sc-16-q-verhulstplein-9017a70b3916e1edee8c3bb90806ce64/",
+   "foto": "https://b.static.nbo.nl/media/17/17128aca6f2c33c6194e6c5dba227a25/768x510/thumb.jpg",
+   "lat": 52.084667,
+   "lng": 4.275019,
+   "eersteGezien": "2026-12-14T23:41:42.584Z"
+  },
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/zoetermeer-2729jb-31-hodenpijlstraat-20d3ed6d18f03a74ba273eec4128010c",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Hodenpijlstraat 31",
+   "plaats": "Zoetermeer",
+   "wijk": "",
+   "postcode": "2729JB",
+   "prijs": 1321,
+   "slaapkamers": 3,
+   "kamers": 0,
+   "m2": 124,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/zoetermeer-2729jb-31-hodenpijlstraat-20d3ed6d18f03a74ba273eec4128010c/",
+   "foto": "https://a.static.nbo.nl/media/34/34cbbf1527f57b104180bc9ce1b7c79c/768x510/thumb.jpg",
+   "lat": 52.065997,
+   "lng": 4.534607,
+   "eersteGezien": "2026-12-14T23:41:41.282Z"
   },
   {
    "id": "ikwilhuren:ikwilhuren.nu/object/hendrik-ido-ambacht-3343de-1-ronnerstraat-henriette-6cd0953a2a4062b116d02dc8d1bb0319",
@@ -256,25 +427,6 @@
    "eersteGezien": "2026-12-14T12:04:37.000000Z"
   },
   {
-   "id": "woonzeker:woonzeker.com/huur/woningen/larensestraat-160-voorzijde",
-   "bron": "woonzeker",
-   "bronNaam": "Woonzeker",
-   "adres": "Larensestraat 160 Voorzijde",
-   "plaats": "Den Haag",
-   "wijk": "",
-   "postcode": "2574 VN",
-   "prijs": 652,
-   "slaapkamers": 1,
-   "kamers": 0,
-   "m2": 33,
-   "type": "",
-   "url": "https://woonzeker.com/huur/woningen/larensestraat-160-voorzijde",
-   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/68a38364-9ac9-4e48-bbf4-c78bfdad6f50/49bf35dd-42e7-4689-8968-106339321493.webp",
-   "lat": 52.0661057,
-   "lng": 4.2777026,
-   "eersteGezien": "2026-12-14T10:04:34.000000Z"
-  },
-  {
    "id": "riva:rivarentals.nl/object/bulgersteyn-rotterdam-h178262257",
    "bron": "riva",
    "bronNaam": "Riva Rentals",
@@ -313,44 +465,6 @@
    "eersteGezien": "2026-12-11T20:50:36.432Z"
   },
   {
-   "id": "woonzeker:woonzeker.com/huur/woningen/beijerlandselaan-24-a03",
-   "bron": "woonzeker",
-   "bronNaam": "Woonzeker",
-   "adres": "Beijerlandselaan 24 A03",
-   "plaats": "Rotterdam",
-   "wijk": "",
-   "postcode": "3074 EJ",
-   "prijs": 1061,
-   "slaapkamers": 2,
-   "kamers": 0,
-   "m2": 63,
-   "type": "",
-   "url": "https://woonzeker.com/huur/woningen/beijerlandselaan-24-a03",
-   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/7b959df7-4855-426a-aa3d-574a90016667/ae78ae0d-f99e-45bd-97bd-bb24e166e61a.webp",
-   "lat": 51.8985437,
-   "lng": 4.5109687,
-   "eersteGezien": "2026-12-11T17:04:48.000000Z"
-  },
-  {
-   "id": "woonzeker:woonzeker.com/huur/woningen/beijerlandselaan-24-a02",
-   "bron": "woonzeker",
-   "bronNaam": "Woonzeker",
-   "adres": "Beijerlandselaan 24 A02",
-   "plaats": "Rotterdam",
-   "wijk": "",
-   "postcode": "3074 EJ",
-   "prijs": 1171,
-   "slaapkamers": 2,
-   "kamers": 0,
-   "m2": 61,
-   "type": "",
-   "url": "https://woonzeker.com/huur/woningen/beijerlandselaan-24-a02",
-   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/b37e5483-7903-48b0-bbb8-cddc97a8b803/db75149b-2e68-48e8-9e05-c97274dbea68.webp",
-   "lat": 51.8985437,
-   "lng": 4.5109687,
-   "eersteGezien": "2026-12-11T17:04:44.000000Z"
-  },
-  {
    "id": "woonzeker:woonzeker.com/huur/woningen/vlaskamp-602",
    "bron": "woonzeker",
    "bronNaam": "Woonzeker",
@@ -368,6 +482,44 @@
    "lat": 52.092553,
    "lng": 4.350865,
    "eersteGezien": "2026-12-11T17:04:41.000000Z"
+  },
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/rotterdam-3069xt-116-paul-desmondsingel-99f22863ddd82e3bba9ee9ca21661cb4",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Paul Desmondsingel 116",
+   "plaats": "Rotterdam",
+   "wijk": "",
+   "postcode": "3069XT",
+   "prijs": 1622,
+   "slaapkamers": 3,
+   "kamers": 0,
+   "m2": 128,
+   "type": "Eengezinswoning",
+   "url": "https://ikwilhuren.nu/object/rotterdam-3069xt-116-paul-desmondsingel-99f22863ddd82e3bba9ee9ca21661cb4/",
+   "foto": "https://c.static.nbo.nl/media/97/97a0298ca3cb9cd328c8f5e771019e2b/768x510/thumb.jpg",
+   "lat": 51.971374,
+   "lng": 4.576456,
+   "eersteGezien": "2026-12-10T23:41:45.165Z"
+  },
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/den-haag-2571aa-69-c-loosduinseweg-148393b0633ac3b356de235c9012acb2",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Loosduinseweg 69 C",
+   "plaats": "Den Haag",
+   "wijk": "",
+   "postcode": "2571AA",
+   "prijs": 1405,
+   "slaapkamers": 2,
+   "kamers": 0,
+   "m2": 82,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/den-haag-2571aa-69-c-loosduinseweg-148393b0633ac3b356de235c9012acb2/",
+   "foto": "https://b.static.nbo.nl/media/88/88179f67a784a1d93f0ecfd14227dbad/768x510/thumb.jpg",
+   "lat": 52.073662,
+   "lng": 4.294068,
+   "eersteGezien": "2026-12-10T23:41:43.880Z"
   },
   {
    "id": "woonzeker:woonzeker.com/huur/woningen/regentesselaan-335-b",
@@ -801,7 +953,7 @@
    "m2": 73,
    "type": "",
    "url": "https://rivarentals.nl/object/henegouwerlaan-rotterdam-h178262250/",
-   "foto": "https://pararius-office-prod.global.ssl.fastly.net/17826/files/photos/export/0c35faaf55264554412a14a203d7f753f1bf87533663475996fc2f00dc76beef.jpg?width=600",
+   "foto": "https://pararius-office-prod.global.ssl.fastly.net/17826/files/photos/export/ceea4a97ae35ee6ba0e24424646c5f9833b7baa1e29787efc0ae5b1bd5ac85c2.jpg?width=600",
    "lat": 51.920875,
    "lng": 4.463182,
    "eersteGezien": "2026-11-30T13:02:07.557Z"
@@ -3550,6 +3702,26 @@
   "turfhaven 539|2511dk|den haag": {
    "lat": 52.077855,
    "lng": 4.31916
+  },
+  "karl weisbardstraat 161|3015gm|rotterdam": {
+   "lat": 51.909641,
+   "lng": 4.464233
+  },
+  "oostplein 511|3031ep|rotterdam": {
+   "lat": 51.924018,
+   "lng": 4.496463
+  },
+  "van oldenbarneveltplaats 24 e|3012ah|rotterdam": {
+   "lat": 51.91955,
+   "lng": 4.478446
+  },
+  "delflandplein 86|2624gd|delft": {
+   "lat": 51.996632,
+   "lng": 4.353812
+  },
+  "verhulstplein 16 q|2517sc|den haag": {
+   "lat": 52.084667,
+   "lng": 4.275019
   }
  }
 }
