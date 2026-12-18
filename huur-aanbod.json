@@ -1,51 +1,70 @@
 {
- "bijgewerkt": "2026-12-18T13:51:02.117Z",
- "laatsteVolledig": "2026-12-18T13:51:02.117Z",
+ "bijgewerkt": "2026-12-18T18:27:36.115Z",
+ "laatsteVolledig": "2026-12-18T18:27:36.115Z",
  "bronnen": {
   "rdam": {
    "naam": "Rdam Makelaars",
    "ok": true,
    "aantal": 67,
-   "tijd": "2026-12-18T13:51:02.117Z"
+   "tijd": "2026-12-18T18:27:36.115Z"
   },
   "riva": {
    "naam": "Riva Rentals",
    "ok": true,
    "aantal": 59,
-   "tijd": "2026-12-18T13:51:02.117Z"
+   "tijd": "2026-12-18T18:27:36.115Z"
   },
   "voorberg": {
    "naam": "Voorberg",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-18T13:51:02.117Z"
+   "tijd": "2026-12-18T18:27:36.115Z"
   },
   "fonzt": {
    "naam": "FONZT",
    "ok": true,
    "aantal": 0,
-   "tijd": "2026-12-18T13:51:02.117Z"
+   "tijd": "2026-12-18T18:27:36.115Z"
   },
   "atta": {
    "naam": "Atta Makelaars",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-18T13:51:02.117Z"
+   "tijd": "2026-12-18T18:27:36.115Z"
   },
   "ikwilhuren": {
    "naam": "Ik wil huren",
    "ok": true,
-   "aantal": 15,
-   "tijd": "2026-12-18T13:51:02.117Z"
+   "aantal": 13,
+   "tijd": "2026-12-18T18:27:36.115Z"
   },
   "woonzeker": {
    "naam": "Woonzeker",
    "ok": true,
-   "aantal": 21,
-   "tijd": "2026-12-18T13:51:02.117Z"
+   "aantal": 22,
+   "tijd": "2026-12-18T18:27:36.115Z"
   }
  },
  "woningen": [
+  {
+   "id": "woonzeker:woonzeker.com/huur/woningen/van-aerssenstraat-207-a",
+   "bron": "woonzeker",
+   "bronNaam": "Woonzeker",
+   "adres": "Van Aerssenstraat 207 A",
+   "plaats": "Den Haag",
+   "wijk": "",
+   "postcode": "2582 JK",
+   "prijs": 1211,
+   "slaapkamers": 1,
+   "kamers": 0,
+   "m2": 64,
+   "type": "",
+   "url": "https://woonzeker.com/huur/woningen/van-aerssenstraat-207-a",
+   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/ba6db16e-fada-4a20-b115-e65290d59347/84f44f41-43dc-48fb-8653-120553d88dd8.webp",
+   "lat": 52.0939605,
+   "lng": 4.2724771,
+   "eersteGezien": "2026-12-18T16:05:16.000000Z"
+  },
   {
    "id": "riva:rivarentals.nl/object/hoekersingel-rotterdam-h178261062",
    "bron": "riva",
@@ -1187,42 +1206,23 @@
    "eersteGezien": "2026-12-18T13:51:02.117Z"
   },
   {
-   "id": "ikwilhuren:ikwilhuren.nu/object/den-haag-2571aa-69-c-loosduinseweg-148393b0633ac3b356de235c9012acb2",
+   "id": "ikwilhuren:ikwilhuren.nu/object/den-haag-2511ez-388-schedeldoekshaven-d946952bb353e2786635976603656e92",
    "bron": "ikwilhuren",
    "bronNaam": "Ik wil huren",
-   "adres": "Loosduinseweg 69 C",
+   "adres": "Schedeldoekshaven 388",
    "plaats": "Den Haag",
    "wijk": "",
-   "postcode": "2571AA",
-   "prijs": 1405,
-   "slaapkamers": 2,
+   "postcode": "2511EZ",
+   "prijs": 1583,
+   "slaapkamers": 1,
    "kamers": 0,
-   "m2": 82,
+   "m2": 71,
    "type": "Appartement",
-   "url": "https://ikwilhuren.nu/object/den-haag-2571aa-69-c-loosduinseweg-148393b0633ac3b356de235c9012acb2/",
-   "foto": "https://b.static.nbo.nl/media/88/88179f67a784a1d93f0ecfd14227dbad/768x510/thumb.jpg",
-   "lat": 52.073662,
-   "lng": 4.294068,
-   "eersteGezien": "2026-12-18T13:51:02.117Z"
-  },
-  {
-   "id": "ikwilhuren:ikwilhuren.nu/object/rotterdam-3069xt-116-paul-desmondsingel-99f22863ddd82e3bba9ee9ca21661cb4",
-   "bron": "ikwilhuren",
-   "bronNaam": "Ik wil huren",
-   "adres": "Paul Desmondsingel 116",
-   "plaats": "Rotterdam",
-   "wijk": "",
-   "postcode": "3069XT",
-   "prijs": 1622,
-   "slaapkamers": 3,
-   "kamers": 0,
-   "m2": 128,
-   "type": "Eengezinswoning",
-   "url": "https://ikwilhuren.nu/object/rotterdam-3069xt-116-paul-desmondsingel-99f22863ddd82e3bba9ee9ca21661cb4/",
-   "foto": "https://c.static.nbo.nl/media/97/97a0298ca3cb9cd328c8f5e771019e2b/768x510/thumb.jpg",
-   "lat": 51.971374,
-   "lng": 4.576456,
-   "eersteGezien": "2026-12-18T13:51:02.117Z"
+   "url": "https://ikwilhuren.nu/object/den-haag-2511ez-388-schedeldoekshaven-d946952bb353e2786635976603656e92/",
+   "foto": "https://a.static.nbo.nl/media/09/09223a39c3c3fd8f6578ee068d07a373/768x510/thumb.jpg",
+   "lat": 52.077208,
+   "lng": 4.319357,
+   "eersteGezien": "2026-12-17T23:35:29.550Z"
   },
   {
    "id": "ikwilhuren:ikwilhuren.nu/object/hendrik-ido-ambacht-3343da-23-cuyplaan-aelbert-698386beba1c148ad5b7bf1f6b0a0cf9",
@@ -1470,25 +1470,6 @@
    "lat": 51.840508,
    "lng": 4.642332,
    "eersteGezien": "2026-12-14T23:07:01.148Z"
-  },
-  {
-   "id": "ikwilhuren:ikwilhuren.nu/object/den-haag-2517sc-16-q-verhulstplein-9017a70b3916e1edee8c3bb90806ce64",
-   "bron": "ikwilhuren",
-   "bronNaam": "Ik wil huren",
-   "adres": "Verhulstplein 16 Q",
-   "plaats": "Den Haag",
-   "wijk": "",
-   "postcode": "2517SC",
-   "prijs": 1425,
-   "slaapkamers": 2,
-   "kamers": 0,
-   "m2": 78,
-   "type": "Appartement",
-   "url": "https://ikwilhuren.nu/object/den-haag-2517sc-16-q-verhulstplein-9017a70b3916e1edee8c3bb90806ce64/",
-   "foto": "https://b.static.nbo.nl/media/17/17128aca6f2c33c6194e6c5dba227a25/768x510/thumb.jpg",
-   "lat": 52.084667,
-   "lng": 4.275019,
-   "eersteGezien": "2026-12-14T23:06:43.026Z"
   },
   {
    "id": "woonzeker:woonzeker.com/huur/woningen/herschelstraat-52-a",
@@ -3784,6 +3765,10 @@
   "dr. a.d. sacharovlaan 302|2405wb|alphen aan de rijn": {
    "lat": 52.127448,
    "lng": 4.654791
+  },
+  "schedeldoekshaven 388|2511ez|den haag": {
+   "lat": 52.077208,
+   "lng": 4.319357
   }
  }
 }
