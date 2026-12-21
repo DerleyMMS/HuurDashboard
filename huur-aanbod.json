@@ -1,51 +1,89 @@
 {
- "bijgewerkt": "2026-12-21T09:53:44.426Z",
- "laatsteVolledig": "2026-12-21T09:53:44.426Z",
+ "bijgewerkt": "2026-12-21T19:34:00.888Z",
+ "laatsteVolledig": "2026-12-21T19:34:00.888Z",
  "bronnen": {
   "rdam": {
    "naam": "Rdam Makelaars",
    "ok": true,
    "aantal": 67,
-   "tijd": "2026-12-21T09:53:44.426Z"
+   "tijd": "2026-12-21T19:34:00.888Z"
   },
   "riva": {
    "naam": "Riva Rentals",
    "ok": true,
-   "aantal": 56,
-   "tijd": "2026-12-21T09:53:44.426Z"
+   "aantal": 57,
+   "tijd": "2026-12-21T19:34:00.888Z"
   },
   "voorberg": {
    "naam": "Voorberg",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-21T09:53:44.426Z"
+   "tijd": "2026-12-21T19:34:00.888Z"
   },
   "fonzt": {
    "naam": "FONZT",
    "ok": true,
    "aantal": 0,
-   "tijd": "2026-12-21T09:53:44.426Z"
+   "tijd": "2026-12-21T19:34:00.888Z"
   },
   "atta": {
    "naam": "Atta Makelaars",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-21T09:53:44.426Z"
+   "tijd": "2026-12-21T19:34:00.888Z"
   },
   "ikwilhuren": {
    "naam": "Ik wil huren",
    "ok": true,
    "aantal": 0,
-   "tijd": "2026-12-21T09:53:44.426Z"
+   "tijd": "2026-12-21T19:34:00.888Z"
   },
   "woonzeker": {
    "naam": "Woonzeker",
    "ok": true,
-   "aantal": 22,
-   "tijd": "2026-12-21T09:53:44.426Z"
+   "aantal": 16,
+   "tijd": "2026-12-21T19:34:00.888Z"
   }
  },
  "woningen": [
+  {
+   "id": "riva:rivarentals.nl/object/maaskade-rotterdam-h178261705",
+   "bron": "riva",
+   "bronNaam": "Riva Rentals",
+   "adres": "Maaskade",
+   "plaats": "Rotterdam",
+   "wijk": "",
+   "postcode": "",
+   "prijs": 2500,
+   "slaapkamers": 2,
+   "kamers": 0,
+   "m2": 91,
+   "type": "",
+   "url": "https://rivarentals.nl/object/maaskade-rotterdam-h178261705/",
+   "foto": "https://pararius-office-prod.global.ssl.fastly.net/17826/files/photos/export/4d908f35e812b11808bd5b9eb351d9238fe9f3fb21f3d81d5f58677a3be56b9d.jpg?width=600",
+   "lat": 51.914256,
+   "lng": 4.494497,
+   "eersteGezien": "2026-12-21T19:34:00.888Z"
+  },
+  {
+   "id": "riva:rivarentals.nl/object/nieuwlandplein-schiedam-h178260827",
+   "bron": "riva",
+   "bronNaam": "Riva Rentals",
+   "adres": "Nieuwlandplein",
+   "plaats": "Schiedam",
+   "wijk": "",
+   "postcode": "",
+   "prijs": 700,
+   "slaapkamers": 2,
+   "kamers": 0,
+   "m2": 85,
+   "type": "",
+   "url": "https://rivarentals.nl/object/nieuwlandplein-schiedam-h178260827/",
+   "foto": "https://pararius-office-prod.global.ssl.fastly.net/17826/files/photos/export/53903307.1771895123-409.jpg?width=600",
+   "lat": 51.921143,
+   "lng": 4.38547,
+   "eersteGezien": "2026-12-21T19:34:00.888Z"
+  },
   {
    "id": "riva:rivarentals.nl/object/hoekersingel-rotterdam-h178261062",
    "bron": "riva",
@@ -358,7 +396,7 @@
    "plaats": "Rotterdam",
    "wijk": "",
    "postcode": "",
-   "prijs": 2800,
+   "prijs": 2500,
    "slaapkamers": 2,
    "kamers": 0,
    "m2": 73,
@@ -519,25 +557,6 @@
    "foto": "https://pararius-office-prod.global.ssl.fastly.net/17826/files/photos/export/8b20b8bf.jpg?width=600",
    "lat": 51.967858,
    "lng": 4.605451,
-   "eersteGezien": "2026-12-19T20:17:23.831Z"
-  },
-  {
-   "id": "riva:rivarentals.nl/object/gedempte-zalmhaven-rotterdam-h178260370",
-   "bron": "riva",
-   "bronNaam": "Riva Rentals",
-   "adres": "Gedempte Zalmhaven",
-   "plaats": "Rotterdam",
-   "wijk": "",
-   "postcode": "",
-   "prijs": 2650,
-   "slaapkamers": 3,
-   "kamers": 0,
-   "m2": 117,
-   "type": "",
-   "url": "https://rivarentals.nl/object/gedempte-zalmhaven-rotterdam-h178260370/",
-   "foto": "https://pararius-office-prod.global.ssl.fastly.net/17826/files/photos/export/1f291f39.jpg?width=600",
-   "lat": 51.910758,
-   "lng": 4.479806,
    "eersteGezien": "2026-12-19T20:17:23.831Z"
   },
   {
@@ -1206,44 +1225,6 @@
    "eersteGezien": "2026-12-14T14:04:35.000000Z"
   },
   {
-   "id": "woonzeker:woonzeker.com/huur/woningen/schietbaanstraat-50-c",
-   "bron": "woonzeker",
-   "bronNaam": "Woonzeker",
-   "adres": "Schietbaanstraat 50 C",
-   "plaats": "Rotterdam",
-   "wijk": "",
-   "postcode": "3014 ZZ",
-   "prijs": 959,
-   "slaapkamers": 1,
-   "kamers": 0,
-   "m2": 37,
-   "type": "",
-   "url": "https://woonzeker.com/huur/woningen/schietbaanstraat-50-c",
-   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/7ec9ec02-524f-4413-8b78-afa93d000aef/25797666-7400-4429-bd61-19d21ddcb309.webp",
-   "lat": 51.9154595,
-   "lng": 4.4636809,
-   "eersteGezien": "2026-12-14T13:04:42.000000Z"
-  },
-  {
-   "id": "woonzeker:woonzeker.com/huur/woningen/schietbaanlaan-39-d",
-   "bron": "woonzeker",
-   "bronNaam": "Woonzeker",
-   "adres": "Schietbaanlaan 39 D",
-   "plaats": "Rotterdam",
-   "wijk": "",
-   "postcode": "3021 LC",
-   "prijs": 1104,
-   "slaapkamers": 1,
-   "kamers": 0,
-   "m2": 55,
-   "type": "",
-   "url": "https://woonzeker.com/huur/woningen/schietbaanlaan-39-d",
-   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/83940681-558a-4032-8d15-caf053b9de19/effc4654-e7fe-4deb-9545-b943f98c4eab.webp",
-   "lat": 51.9157536,
-   "lng": 4.4603744,
-   "eersteGezien": "2026-12-14T13:04:41.000000Z"
-  },
-  {
    "id": "woonzeker:woonzeker.com/huur/woningen/valkenboslaan-47",
    "bron": "woonzeker",
    "bronNaam": "Woonzeker",
@@ -1377,44 +1358,6 @@
    "eersteGezien": "2026-12-08T17:04:51.000000Z"
   },
   {
-   "id": "woonzeker:woonzeker.com/huur/woningen/loenensestraat-119",
-   "bron": "woonzeker",
-   "bronNaam": "Woonzeker",
-   "adres": "Loenensestraat 119",
-   "plaats": "Den Haag",
-   "wijk": "",
-   "postcode": "2574 RH",
-   "prijs": 1327,
-   "slaapkamers": 2,
-   "kamers": 0,
-   "m2": 71,
-   "type": "",
-   "url": "https://woonzeker.com/huur/woningen/loenensestraat-119",
-   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/e500e100-09db-4c02-9d1c-23b3fb117c63/0226adb1-174b-40bb-a447-4386cf5d07b5.webp",
-   "lat": 52.0626609,
-   "lng": 4.2780682,
-   "eersteGezien": "2026-12-08T15:04:37.000000Z"
-  },
-  {
-   "id": "woonzeker:woonzeker.com/huur/woningen/van-kinsbergenstraat-108",
-   "bron": "woonzeker",
-   "bronNaam": "Woonzeker",
-   "adres": "Van Kinsbergenstraat 108",
-   "plaats": "Den Haag",
-   "wijk": "",
-   "postcode": "2518 HB",
-   "prijs": 1420,
-   "slaapkamers": 2,
-   "kamers": 0,
-   "m2": 68,
-   "type": "",
-   "url": "https://woonzeker.com/huur/woningen/van-kinsbergenstraat-108",
-   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/2e66234e-601a-4066-a89e-f94ca1b832b2/a12b3d77-cbdf-454e-a2c5-be72e5b05458.webp",
-   "lat": 52.0817035,
-   "lng": 4.2939246,
-   "eersteGezien": "2026-12-08T15:04:32.000000Z"
-  },
-  {
    "id": "woonzeker:woonzeker.com/huur/woningen/vegelinsoord-12",
    "bron": "woonzeker",
    "bronNaam": "Woonzeker",
@@ -1451,44 +1394,6 @@
    "lat": 51.7894397,
    "lng": 4.6651812,
    "eersteGezien": "2026-12-08T13:04:34.000000Z"
-  },
-  {
-   "id": "woonzeker:woonzeker.com/huur/woningen/frederik-hendriklaan-184-a",
-   "bron": "woonzeker",
-   "bronNaam": "Woonzeker",
-   "adres": "Frederik Hendriklaan 184 A",
-   "plaats": "Den Haag",
-   "wijk": "",
-   "postcode": "2582 BK",
-   "prijs": 2310,
-   "slaapkamers": 2,
-   "kamers": 0,
-   "m2": 69,
-   "type": "",
-   "url": "https://woonzeker.com/huur/woningen/frederik-hendriklaan-184-a",
-   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/1dad540a-98e4-4263-ba00-f5ee9bd6be84/03793d8d-3acd-49a1-88d3-cfd1c9b84179.webp",
-   "lat": 52.0916995,
-   "lng": 4.2753472,
-   "eersteGezien": "2026-12-04T14:04:30.000000Z"
-  },
-  {
-   "id": "woonzeker:woonzeker.com/huur/woningen/steenlaan-121",
-   "bron": "woonzeker",
-   "bronNaam": "Woonzeker",
-   "adres": "Steenlaan 121",
-   "plaats": "Rijswijk",
-   "wijk": "",
-   "postcode": "2282 BC",
-   "prijs": 1700,
-   "slaapkamers": 3,
-   "kamers": 0,
-   "m2": 84,
-   "type": "",
-   "url": "https://woonzeker.com/huur/woningen/steenlaan-121",
-   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/2acf1fc1-a672-42de-a1fe-881475078b91/4880e809-bfda-47e2-81ac-ebc7646154b4.webp",
-   "lat": 52.0567341,
-   "lng": 4.330673,
-   "eersteGezien": "2026-12-02T11:04:16.000000Z"
   },
   {
    "id": "rdam:rdammakelaars.nl/property/goereesestraat-63c",
@@ -3465,6 +3370,10 @@
   "schedeldoekshaven 388|2511ez|den haag": {
    "lat": 52.077208,
    "lng": 4.319357
+  },
+  "nieuwlandplein||schiedam": {
+   "lat": 51.921143,
+   "lng": 4.38547
   }
  }
 }
