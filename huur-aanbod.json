@@ -1,51 +1,89 @@
 {
- "bijgewerkt": "2026-12-23T07:09:29.470Z",
- "laatsteVolledig": "2026-12-23T07:09:29.470Z",
+ "bijgewerkt": "2026-12-23T14:50:16.389Z",
+ "laatsteVolledig": "2026-12-23T14:50:16.389Z",
  "bronnen": {
   "rdam": {
    "naam": "Rdam Makelaars",
    "ok": true,
    "aantal": 67,
-   "tijd": "2026-12-23T07:09:29.470Z"
+   "tijd": "2026-12-23T14:50:16.389Z"
   },
   "riva": {
    "naam": "Riva Rentals",
    "ok": true,
    "aantal": 59,
-   "tijd": "2026-12-23T07:09:29.470Z"
+   "tijd": "2026-12-23T14:50:16.389Z"
   },
   "voorberg": {
    "naam": "Voorberg",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-23T07:09:29.470Z"
+   "tijd": "2026-12-23T14:50:16.389Z"
   },
   "fonzt": {
    "naam": "FONZT",
    "ok": true,
    "aantal": 0,
-   "tijd": "2026-12-23T07:09:29.470Z"
+   "tijd": "2026-12-23T14:50:16.389Z"
   },
   "atta": {
    "naam": "Atta Makelaars",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-23T07:09:29.470Z"
+   "tijd": "2026-12-23T14:50:16.389Z"
   },
   "ikwilhuren": {
    "naam": "Ik wil huren",
    "ok": true,
-   "aantal": 0,
-   "tijd": "2026-12-23T07:09:29.470Z"
+   "aantal": 2,
+   "tijd": "2026-12-23T14:50:16.389Z"
   },
   "woonzeker": {
    "naam": "Woonzeker",
    "ok": true,
    "aantal": 19,
-   "tijd": "2026-12-23T07:09:29.470Z"
+   "tijd": "2026-12-23T14:50:16.389Z"
   }
  },
  "woningen": [
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/leiden-2312ak-20-d2-stationsplein-50e1c25f65623e2172c3510082ecba4b",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Stationsplein 20 D2",
+   "plaats": "Leiden",
+   "wijk": "",
+   "postcode": "2312AK",
+   "prijs": 1221,
+   "slaapkamers": 1,
+   "kamers": 0,
+   "m2": 59,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/leiden-2312ak-20-d2-stationsplein-50e1c25f65623e2172c3510082ecba4b/",
+   "foto": "https://a.static.nbo.nl/media/80/806af4b89e0ac3168bd785b0527729ae/768x510/thumb.jpg",
+   "lat": 52.165748,
+   "lng": 4.483735,
+   "eersteGezien": "2026-12-22T23:11:24.252Z"
+  },
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/den-haag-2511dk-87-turfhaven-7ea61b074799509d87bca9f636bc7a6f",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Turfhaven 87",
+   "plaats": "Den Haag",
+   "wijk": "",
+   "postcode": "2511DK",
+   "prijs": 1384,
+   "slaapkamers": 1,
+   "kamers": 0,
+   "m2": 59,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/den-haag-2511dk-87-turfhaven-7ea61b074799509d87bca9f636bc7a6f/",
+   "foto": "https://d.static.nbo.nl/media/da/da8a0047fde10bfd0db01d2f0918ecbb/768x510/thumb.jpg",
+   "lat": 52.077719,
+   "lng": 4.319553,
+   "eersteGezien": "2026-12-22T23:11:24.252Z"
+  },
   {
    "id": "riva:rivarentals.nl/object/lloydkade-rotterdam-h178262034",
    "bron": "riva",
@@ -2828,7 +2866,7 @@
    "plaats": "Rotterdam",
    "wijk": "",
    "postcode": "3081 CJ",
-   "prijs": 1922,
+   "prijs": 1822,
    "slaapkamers": 3,
    "kamers": 0,
    "m2": 92,
@@ -3477,6 +3515,14 @@
   "damsterdiep||capelle aan den ijssel": {
    "lat": 51.934323,
    "lng": 4.602773
+  },
+  "stationsplein 20 d2|2312ak|leiden": {
+   "lat": 52.165748,
+   "lng": 4.483735
+  },
+  "turfhaven 87|2511dk|den haag": {
+   "lat": 52.077719,
+   "lng": 4.319553
   }
  }
 }
