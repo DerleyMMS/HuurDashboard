@@ -1,51 +1,184 @@
 {
- "bijgewerkt": "2026-12-23T14:50:16.389Z",
- "laatsteVolledig": "2026-12-23T14:50:16.389Z",
+ "bijgewerkt": "2026-12-23T20:15:49.793Z",
+ "laatsteVolledig": "2026-12-23T20:15:49.793Z",
  "bronnen": {
   "rdam": {
    "naam": "Rdam Makelaars",
    "ok": true,
    "aantal": 67,
-   "tijd": "2026-12-23T14:50:16.389Z"
+   "tijd": "2026-12-23T20:15:49.793Z"
   },
   "riva": {
    "naam": "Riva Rentals",
    "ok": true,
-   "aantal": 59,
-   "tijd": "2026-12-23T14:50:16.389Z"
+   "aantal": 61,
+   "tijd": "2026-12-23T20:15:49.793Z"
   },
   "voorberg": {
    "naam": "Voorberg",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-23T14:50:16.389Z"
+   "tijd": "2026-12-23T20:15:49.793Z"
   },
   "fonzt": {
    "naam": "FONZT",
    "ok": true,
    "aantal": 0,
-   "tijd": "2026-12-23T14:50:16.389Z"
+   "tijd": "2026-12-23T20:15:49.793Z"
   },
   "atta": {
    "naam": "Atta Makelaars",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-23T14:50:16.389Z"
+   "tijd": "2026-12-23T20:15:49.793Z"
   },
   "ikwilhuren": {
    "naam": "Ik wil huren",
    "ok": true,
-   "aantal": 2,
-   "tijd": "2026-12-23T14:50:16.389Z"
+   "aantal": 10,
+   "tijd": "2026-12-23T20:15:49.793Z"
   },
   "woonzeker": {
    "naam": "Woonzeker",
    "ok": true,
    "aantal": 19,
-   "tijd": "2026-12-23T14:50:16.389Z"
+   "tijd": "2026-12-23T20:15:49.793Z"
   }
  },
  "woningen": [
+  {
+   "id": "riva:rivarentals.nl/object/zuiderterras-rotterdam-h178262263",
+   "bron": "riva",
+   "bronNaam": "Riva Rentals",
+   "adres": "Zuiderterras",
+   "plaats": "Rotterdam",
+   "wijk": "",
+   "postcode": "",
+   "prijs": 2450,
+   "slaapkamers": 3,
+   "kamers": 0,
+   "m2": 106,
+   "type": "",
+   "url": "https://rivarentals.nl/object/zuiderterras-rotterdam-h178262263/",
+   "foto": "https://pararius-office-prod.global.ssl.fastly.net/17826/files/photos/export/7207544b981ba67ba2ba347060938a52c8b544c07a2d2adccfadd13a5f594a20.jpg?width=600",
+   "lat": 51.884946,
+   "lng": 4.488282,
+   "eersteGezien": "2026-12-23T20:15:49.793Z"
+  },
+  {
+   "id": "riva:rivarentals.nl/object/handelsplein-rotterdam-h178260962",
+   "bron": "riva",
+   "bronNaam": "Riva Rentals",
+   "adres": "Handelsplein",
+   "plaats": "Rotterdam",
+   "wijk": "",
+   "postcode": "",
+   "prijs": 2250,
+   "slaapkamers": 1,
+   "kamers": 0,
+   "m2": 106,
+   "type": "",
+   "url": "https://rivarentals.nl/object/handelsplein-rotterdam-h178260962/",
+   "foto": "https://pararius-office-prod.global.ssl.fastly.net/17826/files/photos/export/53903443.1771893305-532.jpg?width=600",
+   "lat": 51.911124,
+   "lng": 4.499749,
+   "eersteGezien": "2026-12-23T20:15:49.793Z"
+  },
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/den-haag-2511dk-303-turfhaven-1dc74a3780160783007c71a9da6be60c",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Turfhaven 303",
+   "plaats": "Den Haag",
+   "wijk": "",
+   "postcode": "2511DK",
+   "prijs": 1415,
+   "slaapkamers": 1,
+   "kamers": 0,
+   "m2": 59,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/den-haag-2511dk-303-turfhaven-1dc74a3780160783007c71a9da6be60c/",
+   "foto": "https://d.static.nbo.nl/media/2f/2f9a1ab4ffdea026ed6ba2b06cdd997e/768x510/thumb.jpg",
+   "lat": 52.077748,
+   "lng": 4.319614,
+   "eersteGezien": "2026-12-22T23:48:45.381Z"
+  },
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/delft-2611dh-76-zuiderstraat-ac6b7d13c351c4e9ac07f221adad612f",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Zuiderstraat 76",
+   "plaats": "Delft",
+   "wijk": "",
+   "postcode": "2611DH",
+   "prijs": 1164,
+   "slaapkamers": 1,
+   "kamers": 0,
+   "m2": 44,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/delft-2611dh-76-zuiderstraat-ac6b7d13c351c4e9ac07f221adad612f/",
+   "foto": "https://c.static.nbo.nl/media/0f/0f5e4f7169569ad74e8bcf4de6c338ca/768x510/thumb.jpg",
+   "lat": 52.009533,
+   "lng": 4.364907,
+   "eersteGezien": "2026-12-22T23:48:45.381Z"
+  },
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/den-haag-2511dk-243-turfhaven-87d81ecebf9162a0639a07056c07888a",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Turfhaven 243",
+   "plaats": "Den Haag",
+   "wijk": "",
+   "postcode": "2511DK",
+   "prijs": 1415,
+   "slaapkamers": 1,
+   "kamers": 0,
+   "m2": 62,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/den-haag-2511dk-243-turfhaven-87d81ecebf9162a0639a07056c07888a/",
+   "foto": "https://a.static.nbo.nl/media/0c/0c449f9100bfbb3716c569375c589605/768x510/thumb.jpg",
+   "lat": 52.077818,
+   "lng": 4.319291,
+   "eersteGezien": "2026-12-22T23:48:45.381Z"
+  },
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/den-haag-2511ez-482-schedeldoekshaven-8856560744793c6383fa4902c857b176",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Schedeldoekshaven 482",
+   "plaats": "Den Haag",
+   "wijk": "",
+   "postcode": "2511EZ",
+   "prijs": 2544,
+   "slaapkamers": 2,
+   "kamers": 0,
+   "m2": 116,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/den-haag-2511ez-482-schedeldoekshaven-8856560744793c6383fa4902c857b176/",
+   "foto": "https://a.static.nbo.nl/media/fc/fc9967134645d0ca07f74885c36bbad5/768x510/thumb.jpg",
+   "lat": 52.077157,
+   "lng": 4.31925,
+   "eersteGezien": "2026-12-22T23:48:42.863Z"
+  },
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/den-haag-2511dk-483-turfhaven-b2d7b08a2819bfb6b32b150701bb0169",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Turfhaven 483",
+   "plaats": "Den Haag",
+   "wijk": "",
+   "postcode": "2511DK",
+   "prijs": 1877,
+   "slaapkamers": 2,
+   "kamers": 0,
+   "m2": 84,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/den-haag-2511dk-483-turfhaven-b2d7b08a2819bfb6b32b150701bb0169/",
+   "foto": "https://d.static.nbo.nl/media/2f/2f9a1ab4ffdea026ed6ba2b06cdd997e/768x510/thumb.jpg",
+   "lat": 52.077722,
+   "lng": 4.319736,
+   "eersteGezien": "2026-12-22T23:48:42.863Z"
+  },
   {
    "id": "ikwilhuren:ikwilhuren.nu/object/leiden-2312ak-20-d2-stationsplein-50e1c25f65623e2172c3510082ecba4b",
    "bron": "ikwilhuren",
@@ -1223,6 +1356,63 @@
    "lat": 52.0776221,
    "lng": 4.3424053,
    "eersteGezien": "2026-12-22T14:04:39.000000Z"
+  },
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/rijswijk-2284bs-156-prinses-alexia-promenade-926a27f2cc1b0c3918c3f1be55ae764d",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Prinses Alexia Promenade 156",
+   "plaats": "Rijswijk",
+   "wijk": "",
+   "postcode": "2284BS",
+   "prijs": 1822,
+   "slaapkamers": 2,
+   "kamers": 0,
+   "m2": 98,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/rijswijk-2284bs-156-prinses-alexia-promenade-926a27f2cc1b0c3918c3f1be55ae764d/",
+   "foto": "https://d.static.nbo.nl/media/79/793bbde5edf0a41b05f22f7cb8eb2dde/768x510/thumb.jpg",
+   "lat": 52.03807,
+   "lng": 4.315408,
+   "eersteGezien": "2026-12-21T23:48:46.592Z"
+  },
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/den-haag-2516ck-89-c-maanplein-78ffc4d99c13c6fc944b0eb6f91b672b",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Maanplein 89 C",
+   "plaats": "Den Haag",
+   "wijk": "",
+   "postcode": "2516CK",
+   "prijs": 1506,
+   "slaapkamers": 2,
+   "kamers": 0,
+   "m2": 93,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/den-haag-2516ck-89-c-maanplein-78ffc4d99c13c6fc944b0eb6f91b672b/",
+   "foto": "https://a.static.nbo.nl/media/06/0658df32a9f17977362df27ebf5e1909/768x510/thumb.jpg",
+   "lat": 52.067137,
+   "lng": 4.349501,
+   "eersteGezien": "2026-12-20T23:48:47.781Z"
+  },
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/den-haag-2544rm-162-randveen-5f49cd0317dcf232452bec1a26faa141",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Randveen 162",
+   "plaats": "Den Haag",
+   "wijk": "",
+   "postcode": "2544RM",
+   "prijs": 1325,
+   "slaapkamers": 2,
+   "kamers": 0,
+   "m2": 73,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/den-haag-2544rm-162-randveen-5f49cd0317dcf232452bec1a26faa141/",
+   "foto": "https://a.static.nbo.nl/media/9a/9a11f631d64b87823d612b6e751d4610/768x510/thumb.jpg",
+   "lat": 52.039533,
+   "lng": 4.251135,
+   "eersteGezien": "2026-12-20T23:48:47.781Z"
   },
   {
    "id": "voorberg:voorberg.nl/woningen/glazoenowlaan-3-rotterdam-12008b7acea8ef79e41ed8b403b16ac013e06",
@@ -3523,6 +3713,46 @@
   "turfhaven 87|2511dk|den haag": {
    "lat": 52.077719,
    "lng": 4.319553
+  },
+  "zuiderterras||rotterdam": {
+   "lat": 51.884946,
+   "lng": 4.488282
+  },
+  "handelsplein||rotterdam": {
+   "lat": 51.911124,
+   "lng": 4.499749
+  },
+  "turfhaven 303|2511dk|den haag": {
+   "lat": 52.077748,
+   "lng": 4.319614
+  },
+  "zuiderstraat 76|2611dh|delft": {
+   "lat": 52.009533,
+   "lng": 4.364907
+  },
+  "turfhaven 243|2511dk|den haag": {
+   "lat": 52.077818,
+   "lng": 4.319291
+  },
+  "schedeldoekshaven 482|2511ez|den haag": {
+   "lat": 52.077157,
+   "lng": 4.31925
+  },
+  "turfhaven 483|2511dk|den haag": {
+   "lat": 52.077722,
+   "lng": 4.319736
+  },
+  "prinses alexia promenade 156|2284bs|rijswijk": {
+   "lat": 52.03807,
+   "lng": 4.315408
+  },
+  "maanplein 89 c|2516ck|den haag": {
+   "lat": 52.067137,
+   "lng": 4.349501
+  },
+  "randveen 162|2544rm|den haag": {
+   "lat": 52.039533,
+   "lng": 4.251135
   }
  }
 }
