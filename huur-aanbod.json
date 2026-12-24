@@ -1,48 +1,48 @@
 {
- "bijgewerkt": "2026-12-23T20:15:49.793Z",
- "laatsteVolledig": "2026-12-23T20:15:49.793Z",
+ "bijgewerkt": "2026-12-24T00:24:31.473Z",
+ "laatsteVolledig": "2026-12-24T00:24:31.473Z",
  "bronnen": {
   "rdam": {
    "naam": "Rdam Makelaars",
    "ok": true,
    "aantal": 67,
-   "tijd": "2026-12-23T20:15:49.793Z"
+   "tijd": "2026-12-24T00:24:31.473Z"
   },
   "riva": {
    "naam": "Riva Rentals",
    "ok": true,
    "aantal": 61,
-   "tijd": "2026-12-23T20:15:49.793Z"
+   "tijd": "2026-12-24T00:24:31.473Z"
   },
   "voorberg": {
    "naam": "Voorberg",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-23T20:15:49.793Z"
+   "tijd": "2026-12-24T00:24:31.473Z"
   },
   "fonzt": {
    "naam": "FONZT",
    "ok": true,
    "aantal": 0,
-   "tijd": "2026-12-23T20:15:49.793Z"
+   "tijd": "2026-12-24T00:24:31.473Z"
   },
   "atta": {
    "naam": "Atta Makelaars",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-23T20:15:49.793Z"
+   "tijd": "2026-12-24T00:24:31.473Z"
   },
   "ikwilhuren": {
    "naam": "Ik wil huren",
    "ok": true,
    "aantal": 10,
-   "tijd": "2026-12-23T20:15:49.793Z"
+   "tijd": "2026-12-24T00:24:31.473Z"
   },
   "woonzeker": {
    "naam": "Woonzeker",
    "ok": true,
    "aantal": 19,
-   "tijd": "2026-12-23T20:15:49.793Z"
+   "tijd": "2026-12-24T00:24:31.473Z"
   }
  },
  "woningen": [
@@ -1035,25 +1035,6 @@
    "eersteGezien": "2026-12-22T15:37:42.827Z"
   },
   {
-   "id": "riva:rivarentals.nl/object/teylerstraat-schiedam-h178262215",
-   "bron": "riva",
-   "bronNaam": "Riva Rentals",
-   "adres": "Teylerstraat",
-   "plaats": "Schiedam",
-   "wijk": "",
-   "postcode": "",
-   "prijs": 2650,
-   "slaapkamers": 2,
-   "kamers": 0,
-   "m2": 52,
-   "type": "",
-   "url": "https://rivarentals.nl/object/teylerstraat-schiedam-h178262215/",
-   "foto": "https://pararius-office-prod.global.ssl.fastly.net/17826/files/photos/export/feccd3f9.jpg?width=600",
-   "lat": 51.919874,
-   "lng": 4.41038,
-   "eersteGezien": "2026-12-22T15:37:42.827Z"
-  },
-  {
    "id": "riva:rivarentals.nl/object/teylerstraat-schiedam-h178262216",
    "bron": "riva",
    "bronNaam": "Riva Rentals",
@@ -1068,6 +1049,25 @@
    "type": "",
    "url": "https://rivarentals.nl/object/teylerstraat-schiedam-h178262216/",
    "foto": "https://pararius-office-prod.global.ssl.fastly.net/17826/files/photos/export/1ac55ee6.jpg?width=600",
+   "lat": 51.919874,
+   "lng": 4.41038,
+   "eersteGezien": "2026-12-22T15:37:42.827Z"
+  },
+  {
+   "id": "riva:rivarentals.nl/object/teylerstraat-schiedam-h178262215",
+   "bron": "riva",
+   "bronNaam": "Riva Rentals",
+   "adres": "Teylerstraat",
+   "plaats": "Schiedam",
+   "wijk": "",
+   "postcode": "",
+   "prijs": 2650,
+   "slaapkamers": 2,
+   "kamers": 0,
+   "m2": 52,
+   "type": "",
+   "url": "https://rivarentals.nl/object/teylerstraat-schiedam-h178262215/",
+   "foto": "https://pararius-office-prod.global.ssl.fastly.net/17826/files/photos/export/feccd3f9.jpg?width=600",
    "lat": 51.919874,
    "lng": 4.41038,
    "eersteGezien": "2026-12-22T15:37:42.827Z"
