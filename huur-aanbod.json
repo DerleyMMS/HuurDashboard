@@ -1,48 +1,48 @@
 {
- "bijgewerkt": "2026-12-27T19:58:24.192Z",
- "laatsteVolledig": "2026-12-27T19:58:24.192Z",
+ "bijgewerkt": "2026-12-27T23:28:41.783Z",
+ "laatsteVolledig": "2026-12-27T23:28:41.783Z",
  "bronnen": {
   "rdam": {
    "naam": "Rdam Makelaars",
    "ok": true,
    "aantal": 67,
-   "tijd": "2026-12-27T19:58:24.192Z"
+   "tijd": "2026-12-27T23:28:41.783Z"
   },
   "riva": {
    "naam": "Riva Rentals",
    "ok": true,
    "aantal": 65,
-   "tijd": "2026-12-27T19:58:24.192Z"
+   "tijd": "2026-12-27T23:28:41.783Z"
   },
   "voorberg": {
    "naam": "Voorberg",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-27T19:58:24.192Z"
+   "tijd": "2026-12-27T23:28:41.783Z"
   },
   "fonzt": {
    "naam": "FONZT",
    "ok": true,
    "aantal": 0,
-   "tijd": "2026-12-27T19:58:24.192Z"
+   "tijd": "2026-12-27T23:28:41.783Z"
   },
   "atta": {
    "naam": "Atta Makelaars",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-27T19:58:24.192Z"
+   "tijd": "2026-12-27T23:28:41.783Z"
   },
   "ikwilhuren": {
    "naam": "Ik wil huren",
    "ok": true,
    "aantal": 21,
-   "tijd": "2026-12-27T19:58:24.192Z"
+   "tijd": "2026-12-27T23:28:41.783Z"
   },
   "woonzeker": {
    "naam": "Woonzeker",
    "ok": true,
    "aantal": 26,
-   "tijd": "2026-12-27T19:58:24.192Z"
+   "tijd": "2026-12-27T23:28:41.783Z"
   }
  },
  "woningen": [
