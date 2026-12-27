@@ -1,48 +1,48 @@
 {
- "bijgewerkt": "2026-12-27T15:36:18.810Z",
- "laatsteVolledig": "2026-12-27T15:36:18.810Z",
+ "bijgewerkt": "2026-12-27T19:58:24.192Z",
+ "laatsteVolledig": "2026-12-27T19:58:24.192Z",
  "bronnen": {
   "rdam": {
    "naam": "Rdam Makelaars",
    "ok": true,
    "aantal": 67,
-   "tijd": "2026-12-27T15:36:18.810Z"
+   "tijd": "2026-12-27T19:58:24.192Z"
   },
   "riva": {
    "naam": "Riva Rentals",
    "ok": true,
    "aantal": 65,
-   "tijd": "2026-12-27T15:36:18.810Z"
+   "tijd": "2026-12-27T19:58:24.192Z"
   },
   "voorberg": {
    "naam": "Voorberg",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-27T15:36:18.810Z"
+   "tijd": "2026-12-27T19:58:24.192Z"
   },
   "fonzt": {
    "naam": "FONZT",
    "ok": true,
    "aantal": 0,
-   "tijd": "2026-12-27T15:36:18.810Z"
+   "tijd": "2026-12-27T19:58:24.192Z"
   },
   "atta": {
    "naam": "Atta Makelaars",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-27T15:36:18.810Z"
+   "tijd": "2026-12-27T19:58:24.192Z"
   },
   "ikwilhuren": {
    "naam": "Ik wil huren",
    "ok": true,
-   "aantal": 20,
-   "tijd": "2026-12-27T15:36:18.810Z"
+   "aantal": 21,
+   "tijd": "2026-12-27T19:58:24.192Z"
   },
   "woonzeker": {
    "naam": "Woonzeker",
    "ok": true,
    "aantal": 26,
-   "tijd": "2026-12-27T15:36:18.810Z"
+   "tijd": "2026-12-27T19:58:24.192Z"
   }
  },
  "woningen": [
@@ -1831,6 +1831,25 @@
    "lat": 52.0776221,
    "lng": 4.3424053,
    "eersteGezien": "2026-12-22T14:04:39.000000Z"
+  },
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/rijswijk-2284bs-156-prinses-alexia-promenade-926a27f2cc1b0c3918c3f1be55ae764d",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Prinses Alexia Promenade 156",
+   "plaats": "Rijswijk",
+   "wijk": "",
+   "postcode": "2284BS",
+   "prijs": 1822,
+   "slaapkamers": 2,
+   "kamers": 0,
+   "m2": 98,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/rijswijk-2284bs-156-prinses-alexia-promenade-926a27f2cc1b0c3918c3f1be55ae764d/",
+   "foto": "https://d.static.nbo.nl/media/79/793bbde5edf0a41b05f22f7cb8eb2dde/768x510/thumb.jpg",
+   "lat": 52.03807,
+   "lng": 4.315408,
+   "eersteGezien": "2026-12-21T23:47:39.476Z"
   },
   {
    "id": "woonzeker:woonzeker.com/huur/woningen/van-aerssenstraat-207-a",
