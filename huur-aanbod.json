@@ -1,51 +1,89 @@
 {
- "bijgewerkt": "2026-12-29T19:11:46.449Z",
- "laatsteVolledig": "2026-12-29T19:11:46.449Z",
+ "bijgewerkt": "2026-12-30T00:34:25.290Z",
+ "laatsteVolledig": "2026-12-30T00:34:25.290Z",
  "bronnen": {
   "rdam": {
    "naam": "Rdam Makelaars",
    "ok": true,
    "aantal": 67,
-   "tijd": "2026-12-29T19:11:46.449Z"
+   "tijd": "2026-12-30T00:34:25.290Z"
   },
   "riva": {
    "naam": "Riva Rentals",
    "ok": true,
    "aantal": 59,
-   "tijd": "2026-12-29T19:11:46.449Z"
+   "tijd": "2026-12-30T00:34:25.290Z"
   },
   "voorberg": {
    "naam": "Voorberg",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-29T19:11:46.449Z"
+   "tijd": "2026-12-30T00:34:25.290Z"
   },
   "fonzt": {
    "naam": "FONZT",
    "ok": true,
    "aantal": 0,
-   "tijd": "2026-12-29T19:11:46.449Z"
+   "tijd": "2026-12-30T00:34:25.290Z"
   },
   "atta": {
    "naam": "Atta Makelaars",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-29T19:11:46.449Z"
+   "tijd": "2026-12-30T00:34:25.290Z"
   },
   "ikwilhuren": {
    "naam": "Ik wil huren",
    "ok": true,
    "aantal": 13,
-   "tijd": "2026-12-29T19:11:46.449Z"
+   "tijd": "2026-12-30T00:34:25.290Z"
   },
   "woonzeker": {
    "naam": "Woonzeker",
    "ok": true,
    "aantal": 24,
-   "tijd": "2026-12-29T19:11:46.449Z"
+   "tijd": "2026-12-30T00:34:25.290Z"
   }
  },
  "woningen": [
+  {
+   "id": "riva:rivarentals.nl/object/beukelsdijk-rotterdam-h178262240",
+   "bron": "riva",
+   "bronNaam": "Riva Rentals",
+   "adres": "Beukelsdijk",
+   "plaats": "Rotterdam",
+   "wijk": "",
+   "postcode": "",
+   "prijs": 2450,
+   "slaapkamers": 2,
+   "kamers": 0,
+   "m2": 86,
+   "type": "",
+   "url": "https://rivarentals.nl/object/beukelsdijk-rotterdam-h178262240/",
+   "foto": "https://pararius-office-prod.global.ssl.fastly.net/17826/files/photos/export/9b708c9364c1d62795337ec9d060a03e0ced30762d4531b98991e29b7e8e82fc.jpg?width=600",
+   "lat": 51.921327,
+   "lng": 4.456168,
+   "eersteGezien": "2026-12-30T00:34:25.290Z"
+  },
+  {
+   "id": "riva:rivarentals.nl/object/sint-jobskade-rotterdam-h178262238",
+   "bron": "riva",
+   "bronNaam": "Riva Rentals",
+   "adres": "Sint-Jobskade",
+   "plaats": "Rotterdam",
+   "wijk": "",
+   "postcode": "",
+   "prijs": 2900,
+   "slaapkamers": 2,
+   "kamers": 0,
+   "m2": 91,
+   "type": "",
+   "url": "https://rivarentals.nl/object/sint-jobskade-rotterdam-h178262238/",
+   "foto": "https://pararius-office-prod.global.ssl.fastly.net/17826/files/photos/export/ee37c14a.jpg?width=600",
+   "lat": 51.903417,
+   "lng": 4.462901,
+   "eersteGezien": "2026-12-30T00:34:25.290Z"
+  },
   {
    "id": "riva:rivarentals.nl/object/bergselaan-rotterdam-h178262268",
    "bron": "riva",
@@ -878,44 +916,6 @@
    "type": "",
    "url": "https://rivarentals.nl/object/teylerstraat-schiedam-h178262218/",
    "foto": "https://pararius-office-prod.global.ssl.fastly.net/17826/files/photos/export/ee63d93d.jpg?width=600",
-   "lat": 51.919874,
-   "lng": 4.41038,
-   "eersteGezien": "2026-12-29T19:11:46.449Z"
-  },
-  {
-   "id": "riva:rivarentals.nl/object/teylerstraat-schiedam-h178262217",
-   "bron": "riva",
-   "bronNaam": "Riva Rentals",
-   "adres": "Teylerstraat",
-   "plaats": "Schiedam",
-   "wijk": "",
-   "postcode": "",
-   "prijs": 4250,
-   "slaapkamers": 3,
-   "kamers": 0,
-   "m2": 102,
-   "type": "",
-   "url": "https://rivarentals.nl/object/teylerstraat-schiedam-h178262217/",
-   "foto": "https://pararius-office-prod.global.ssl.fastly.net/17826/files/photos/export/dc972d9f.jpg?width=600",
-   "lat": 51.919874,
-   "lng": 4.41038,
-   "eersteGezien": "2026-12-29T19:11:46.449Z"
-  },
-  {
-   "id": "riva:rivarentals.nl/object/teylerstraat-schiedam-h178262215",
-   "bron": "riva",
-   "bronNaam": "Riva Rentals",
-   "adres": "Teylerstraat",
-   "plaats": "Schiedam",
-   "wijk": "",
-   "postcode": "",
-   "prijs": 2650,
-   "slaapkamers": 2,
-   "kamers": 0,
-   "m2": 52,
-   "type": "",
-   "url": "https://rivarentals.nl/object/teylerstraat-schiedam-h178262215/",
-   "foto": "https://pararius-office-prod.global.ssl.fastly.net/17826/files/photos/export/feccd3f9.jpg?width=600",
    "lat": 51.919874,
    "lng": 4.41038,
    "eersteGezien": "2026-12-29T19:11:46.449Z"
