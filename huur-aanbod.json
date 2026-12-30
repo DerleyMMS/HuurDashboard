@@ -1,51 +1,70 @@
 {
- "bijgewerkt": "2026-12-30T15:00:20.949Z",
- "laatsteVolledig": "2026-12-30T15:00:20.949Z",
+ "bijgewerkt": "2026-12-30T21:06:39.206Z",
+ "laatsteVolledig": "2026-12-30T21:06:39.206Z",
  "bronnen": {
   "rdam": {
    "naam": "Rdam Makelaars",
    "ok": true,
    "aantal": 67,
-   "tijd": "2026-12-30T15:00:20.949Z"
+   "tijd": "2026-12-30T21:06:39.206Z"
   },
   "riva": {
    "naam": "Riva Rentals",
    "ok": true,
    "aantal": 63,
-   "tijd": "2026-12-30T15:00:20.949Z"
+   "tijd": "2026-12-30T21:06:39.206Z"
   },
   "voorberg": {
    "naam": "Voorberg",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-30T15:00:20.949Z"
+   "tijd": "2026-12-30T21:06:39.206Z"
   },
   "fonzt": {
    "naam": "FONZT",
    "ok": true,
    "aantal": 0,
-   "tijd": "2026-12-30T15:00:20.949Z"
+   "tijd": "2026-12-30T21:06:39.206Z"
   },
   "atta": {
    "naam": "Atta Makelaars",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-30T15:00:20.949Z"
+   "tijd": "2026-12-30T21:06:39.206Z"
   },
   "ikwilhuren": {
    "naam": "Ik wil huren",
    "ok": true,
-   "aantal": 22,
-   "tijd": "2026-12-30T15:00:20.949Z"
+   "aantal": 24,
+   "tijd": "2026-12-30T21:06:39.206Z"
   },
   "woonzeker": {
    "naam": "Woonzeker",
    "ok": true,
-   "aantal": 26,
-   "tijd": "2026-12-30T15:00:20.949Z"
+   "aantal": 20,
+   "tijd": "2026-12-30T21:06:39.206Z"
   }
  },
  "woningen": [
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/den-haag-2511dk-483-turfhaven-b2d7b08a2819bfb6b32b150701bb0169",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Turfhaven 483",
+   "plaats": "Den Haag",
+   "wijk": "",
+   "postcode": "2511DK",
+   "prijs": 1877,
+   "slaapkamers": 2,
+   "kamers": 0,
+   "m2": 84,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/den-haag-2511dk-483-turfhaven-b2d7b08a2819bfb6b32b150701bb0169/",
+   "foto": "https://d.static.nbo.nl/media/2f/2f9a1ab4ffdea026ed6ba2b06cdd997e/768x510/thumb.jpg",
+   "lat": 52.077722,
+   "lng": 4.319736,
+   "eersteGezien": "2026-12-30T21:06:39.206Z"
+  },
   {
    "id": "riva:rivarentals.nl/object/walravenstraat-rotterdam-h178262269",
    "bron": "riva",
@@ -197,6 +216,25 @@
    "lat": 51.903417,
    "lng": 4.462901,
    "eersteGezien": "2026-12-30T00:34:25.290Z"
+  },
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/s-gravenzande-2692gm-56-grote-vos-b7857d2cdcfbe04469211d3d17794fe3",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Grote Vos 56",
+   "plaats": "'s-gravenzande",
+   "wijk": "",
+   "postcode": "2692GM",
+   "prijs": 1145,
+   "slaapkamers": 2,
+   "kamers": 0,
+   "m2": 73,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/s-gravenzande-2692gm-56-grote-vos-b7857d2cdcfbe04469211d3d17794fe3/",
+   "foto": "https://c.static.nbo.nl/media/53/532c049e46aa804a79ab77dd48c11288/768x510/thumb.jpg",
+   "lat": 51.990118,
+   "lng": 4.184311,
+   "eersteGezien": "2026-12-29T23:26:08.715Z"
   },
   {
    "id": "ikwilhuren:ikwilhuren.nu/object/delft-2624gd-194-delflandplein-1fe7d70898aafc2607f67fdb1796e9a7",
@@ -592,7 +630,7 @@
    "m2": 55,
    "type": "",
    "url": "https://rivarentals.nl/object/provenierssingel-rotterdam-h178262261/",
-   "foto": "https://pararius-office-prod.global.ssl.fastly.net/17826/files/photos/export/cfaee978b61bcae1bdbf8a3e4b77c97c63d70989e6f62bb1e666495b2efc58c7.jpg?width=600",
+   "foto": "https://pararius-office-prod.global.ssl.fastly.net/17826/files/photos/originals/cfaee978b61bcae1bdbf8a3e4b77c97c63d70989e6f62bb1e666495b2efc58c7.jpg?fit=bounds&#038;width=1200",
    "lat": 51.927506,
    "lng": 4.471485,
    "eersteGezien": "2026-12-29T19:11:46.449Z"
@@ -1073,25 +1111,6 @@
    "eersteGezien": "2026-12-29T19:11:46.449Z"
   },
   {
-   "id": "riva:rivarentals.nl/object/saftlevenstraat-rotterdam-h178262222",
-   "bron": "riva",
-   "bronNaam": "Riva Rentals",
-   "adres": "Saftlevenstraat",
-   "plaats": "Rotterdam",
-   "wijk": "",
-   "postcode": "",
-   "prijs": 2500,
-   "slaapkamers": 0,
-   "kamers": 0,
-   "m2": 30,
-   "type": "",
-   "url": "https://rivarentals.nl/object/saftlevenstraat-rotterdam-h178262222/",
-   "foto": "https://pararius-office-prod.global.ssl.fastly.net/17826/files/photos/export/69161947.jpg?width=600",
-   "lat": 51.913299,
-   "lng": 4.465524,
-   "eersteGezien": "2026-12-29T19:11:46.449Z"
-  },
-  {
    "id": "riva:rivarentals.nl/object/s-gravendijkwal-rotterdam-h178262224",
    "bron": "riva",
    "bronNaam": "Riva Rentals",
@@ -1130,6 +1149,25 @@
    "eersteGezien": "2026-12-29T19:11:46.449Z"
   },
   {
+   "id": "riva:rivarentals.nl/object/saftlevenstraat-rotterdam-h178262222",
+   "bron": "riva",
+   "bronNaam": "Riva Rentals",
+   "adres": "Saftlevenstraat",
+   "plaats": "Rotterdam",
+   "wijk": "",
+   "postcode": "",
+   "prijs": 2500,
+   "slaapkamers": 0,
+   "kamers": 0,
+   "m2": 30,
+   "type": "",
+   "url": "https://rivarentals.nl/object/saftlevenstraat-rotterdam-h178262222/",
+   "foto": "https://pararius-office-prod.global.ssl.fastly.net/17826/files/photos/originals/69161947.jpg?fit=bounds&#038;width=1200",
+   "lat": 51.913299,
+   "lng": 4.465524,
+   "eersteGezien": "2026-12-29T19:11:46.449Z"
+  },
+  {
    "id": "riva:rivarentals.nl/object/saftlevenstraat-rotterdam-h178262221",
    "bron": "riva",
    "bronNaam": "Riva Rentals",
@@ -1143,26 +1181,7 @@
    "m2": 35,
    "type": "",
    "url": "https://rivarentals.nl/object/saftlevenstraat-rotterdam-h178262221/",
-   "foto": "https://pararius-office-prod.global.ssl.fastly.net/17826/files/photos/export/c4b344de.jpg?width=600",
-   "lat": 51.913299,
-   "lng": 4.465524,
-   "eersteGezien": "2026-12-29T19:11:46.449Z"
-  },
-  {
-   "id": "riva:rivarentals.nl/object/saftlevenstraat-rotterdam-h178262219",
-   "bron": "riva",
-   "bronNaam": "Riva Rentals",
-   "adres": "Saftlevenstraat",
-   "plaats": "Rotterdam",
-   "wijk": "",
-   "postcode": "",
-   "prijs": 2500,
-   "slaapkamers": 1,
-   "kamers": 0,
-   "m2": 35,
-   "type": "",
-   "url": "https://rivarentals.nl/object/saftlevenstraat-rotterdam-h178262219/",
-   "foto": "https://pararius-office-prod.global.ssl.fastly.net/17826/files/photos/export/45cc3784.jpg?width=600",
+   "foto": "https://pararius-office-prod.global.ssl.fastly.net/17826/files/photos/originals/c4b344de.jpg?fit=bounds&#038;width=1200",
    "lat": 51.913299,
    "lng": 4.465524,
    "eersteGezien": "2026-12-29T19:11:46.449Z"
@@ -1184,6 +1203,25 @@
    "foto": "https://pararius-office-prod.global.ssl.fastly.net/17826/files/photos/originals/4eb97655.jpg?fit=bounds&#038;width=1200",
    "lat": 51.921737,
    "lng": 4.470886,
+   "eersteGezien": "2026-12-29T19:11:46.449Z"
+  },
+  {
+   "id": "riva:rivarentals.nl/object/saftlevenstraat-rotterdam-h178262219",
+   "bron": "riva",
+   "bronNaam": "Riva Rentals",
+   "adres": "Saftlevenstraat",
+   "plaats": "Rotterdam",
+   "wijk": "",
+   "postcode": "",
+   "prijs": 2500,
+   "slaapkamers": 1,
+   "kamers": 0,
+   "m2": 35,
+   "type": "",
+   "url": "https://rivarentals.nl/object/saftlevenstraat-rotterdam-h178262219/",
+   "foto": "https://pararius-office-prod.global.ssl.fastly.net/17826/files/photos/originals/45cc3784.jpg?fit=bounds&#038;width=1200",
+   "lat": 51.913299,
+   "lng": 4.465524,
    "eersteGezien": "2026-12-29T19:11:46.449Z"
   },
   {
@@ -1852,44 +1890,6 @@
    "eersteGezien": "2026-12-22T23:48:42.863Z"
   },
   {
-   "id": "woonzeker:woonzeker.com/huur/woningen/van-alphenstraat-62-s",
-   "bron": "woonzeker",
-   "bronNaam": "Woonzeker",
-   "adres": "van Alphenstraat 62 S",
-   "plaats": "Voorburg",
-   "wijk": "",
-   "postcode": "2274 NC",
-   "prijs": 1269,
-   "slaapkamers": 1,
-   "kamers": 0,
-   "m2": 49,
-   "type": "",
-   "url": "https://woonzeker.com/huur/woningen/van-alphenstraat-62-s",
-   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/6f1b6813-c032-41f7-a8c2-9fc184572914/12b7b0b5-d09a-4b7b-b1e6-c5107f63c790.webp",
-   "lat": 52.0776221,
-   "lng": 4.3424053,
-   "eersteGezien": "2026-12-22T14:04:39.000000Z"
-  },
-  {
-   "id": "woonzeker:woonzeker.com/huur/woningen/van-aerssenstraat-207-a",
-   "bron": "woonzeker",
-   "bronNaam": "Woonzeker",
-   "adres": "Van Aerssenstraat 207 A",
-   "plaats": "Den Haag",
-   "wijk": "",
-   "postcode": "2582 JK",
-   "prijs": 1211,
-   "slaapkamers": 1,
-   "kamers": 0,
-   "m2": 64,
-   "type": "",
-   "url": "https://woonzeker.com/huur/woningen/van-aerssenstraat-207-a",
-   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/ba6db16e-fada-4a20-b115-e65290d59347/84f44f41-43dc-48fb-8653-120553d88dd8.webp",
-   "lat": 52.0939605,
-   "lng": 4.2724771,
-   "eersteGezien": "2026-12-18T16:05:16.000000Z"
-  },
-  {
    "id": "woonzeker:woonzeker.com/huur/woningen/beijerlandselaan-20-b01",
    "bron": "woonzeker",
    "bronNaam": "Woonzeker",
@@ -1926,44 +1926,6 @@
    "lat": 52.0732474,
    "lng": 4.2773467,
    "eersteGezien": "2026-12-14T14:04:37.000000Z"
-  },
-  {
-   "id": "woonzeker:woonzeker.com/huur/woningen/schiedamsesingel-143-c",
-   "bron": "woonzeker",
-   "bronNaam": "Woonzeker",
-   "adres": "Schiedamsesingel 143 C",
-   "plaats": "Rotterdam",
-   "wijk": "",
-   "postcode": "3012 BA",
-   "prijs": 1650,
-   "slaapkamers": 1,
-   "kamers": 0,
-   "m2": 55,
-   "type": "",
-   "url": "https://woonzeker.com/huur/woningen/schiedamsesingel-143-c",
-   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/3cdf1ee3-646e-4788-992d-a57da3e724ff/bd7856f4-1e1e-44e1-9e4b-00a4abf0fd93.webp",
-   "lat": 51.9148046,
-   "lng": 4.4784954,
-   "eersteGezien": "2026-12-14T14:04:35.000000Z"
-  },
-  {
-   "id": "woonzeker:woonzeker.com/huur/woningen/valkenboslaan-47",
-   "bron": "woonzeker",
-   "bronNaam": "Woonzeker",
-   "adres": "Valkenboslaan 47",
-   "plaats": "Den Haag",
-   "wijk": "",
-   "postcode": "2563 CE",
-   "prijs": 1023,
-   "slaapkamers": 1,
-   "kamers": 0,
-   "m2": 39,
-   "type": "",
-   "url": "https://woonzeker.com/huur/woningen/valkenboslaan-47",
-   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/b1866983-1127-4d87-8ad6-4a20f96e9e64/56b5eecb-6cfa-4eaf-a624-8d937eaaf204.webp",
-   "lat": 52.0763677,
-   "lng": 4.2751585,
-   "eersteGezien": "2026-12-14T12:04:38.000000Z"
   },
   {
    "id": "woonzeker:woonzeker.com/huur/woningen/steenlaan-49",
@@ -2004,25 +1966,6 @@
    "eersteGezien": "2026-12-11T17:04:41.000000Z"
   },
   {
-   "id": "woonzeker:woonzeker.com/huur/woningen/regentesselaan-335-b",
-   "bron": "woonzeker",
-   "bronNaam": "Woonzeker",
-   "adres": "Regentesselaan 335 B",
-   "plaats": "Den Haag",
-   "wijk": "",
-   "postcode": "2562 EC",
-   "prijs": 1043,
-   "slaapkamers": 1,
-   "kamers": 0,
-   "m2": 30,
-   "type": "",
-   "url": "https://woonzeker.com/huur/woningen/regentesselaan-335-b",
-   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/449a6ada-8caf-4d26-b4a0-c26e6488a367/88cb56eb-1459-415f-8646-be01dfb37c98.webp",
-   "lat": 52.0718743,
-   "lng": 4.2841268,
-   "eersteGezien": "2026-12-10T17:04:24.000000Z"
-  },
-  {
    "id": "woonzeker:woonzeker.com/huur/woningen/fazantstraat-154-c",
    "bron": "woonzeker",
    "bronNaam": "Woonzeker",
@@ -2040,25 +1983,6 @@
    "lat": 51.8848076,
    "lng": 4.4736807,
    "eersteGezien": "2026-12-09T09:04:02.000000Z"
-  },
-  {
-   "id": "woonzeker:woonzeker.com/huur/woningen/loosduinseweg-593",
-   "bron": "woonzeker",
-   "bronNaam": "Woonzeker",
-   "adres": "Loosduinseweg 593",
-   "plaats": "Den Haag",
-   "wijk": "",
-   "postcode": "2571 AH",
-   "prijs": 1467,
-   "slaapkamers": 2,
-   "kamers": 0,
-   "m2": 48,
-   "type": "",
-   "url": "https://woonzeker.com/huur/woningen/loosduinseweg-593",
-   "foto": "https://cdn.realmark.cloud/marketsuite/media/projects/1038/publicPhotos/9f836872-4572-461e-844c-33346357315e/eea65be6-e84f-474b-842f-e90a0cbb8de1.webp",
-   "lat": 52.0718282,
-   "lng": 4.2876556,
-   "eersteGezien": "2026-12-08T17:04:57.000000Z"
   },
   {
    "id": "woonzeker:woonzeker.com/huur/woningen/valkenboslaan-102-c",
@@ -4312,6 +4236,10 @@
   "364|2316xd|leiden": {
    "lat": 52.170268,
    "lng": 4.487588
+  },
+  "grote vos 56|2692gm|'s-gravenzande": {
+   "lat": 51.990118,
+   "lng": 4.184311
   }
  }
 }
