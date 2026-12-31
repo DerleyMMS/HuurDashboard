@@ -1,51 +1,70 @@
 {
- "bijgewerkt": "2026-12-30T21:06:39.206Z",
- "laatsteVolledig": "2026-12-30T21:06:39.206Z",
+ "bijgewerkt": "2026-12-31T01:39:35.840Z",
+ "laatsteVolledig": "2026-12-31T01:39:35.840Z",
  "bronnen": {
   "rdam": {
    "naam": "Rdam Makelaars",
    "ok": true,
    "aantal": 67,
-   "tijd": "2026-12-30T21:06:39.206Z"
+   "tijd": "2026-12-31T01:39:35.840Z"
   },
   "riva": {
    "naam": "Riva Rentals",
    "ok": true,
    "aantal": 63,
-   "tijd": "2026-12-30T21:06:39.206Z"
+   "tijd": "2026-12-31T01:39:35.840Z"
   },
   "voorberg": {
    "naam": "Voorberg",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-30T21:06:39.206Z"
+   "tijd": "2026-12-31T01:39:35.840Z"
   },
   "fonzt": {
    "naam": "FONZT",
    "ok": true,
    "aantal": 0,
-   "tijd": "2026-12-30T21:06:39.206Z"
+   "tijd": "2026-12-31T01:39:35.840Z"
   },
   "atta": {
    "naam": "Atta Makelaars",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-30T21:06:39.206Z"
+   "tijd": "2026-12-31T01:39:35.840Z"
   },
   "ikwilhuren": {
    "naam": "Ik wil huren",
    "ok": true,
-   "aantal": 24,
-   "tijd": "2026-12-30T21:06:39.206Z"
+   "aantal": 25,
+   "tijd": "2026-12-31T01:39:35.840Z"
   },
   "woonzeker": {
    "naam": "Woonzeker",
    "ok": true,
    "aantal": 20,
-   "tijd": "2026-12-30T21:06:39.206Z"
+   "tijd": "2026-12-31T01:39:35.840Z"
   }
  },
  "woningen": [
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/den-haag-2516ck-97-c-maanplein-8184271839ece4cc5b52767d30a7c56a",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Maanplein 97 C",
+   "plaats": "Den Haag",
+   "wijk": "",
+   "postcode": "2516CK",
+   "prijs": 1922,
+   "slaapkamers": 1,
+   "kamers": 0,
+   "m2": 121,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/den-haag-2516ck-97-c-maanplein-8184271839ece4cc5b52767d30a7c56a/",
+   "foto": "https://d.static.nbo.nl/media/1e/1e59bca173066ab34eaf0112d714e587/768x510/thumb.jpg",
+   "lat": 52.067004,
+   "lng": 4.34936,
+   "eersteGezien": "2026-12-31T01:39:35.840Z"
+  },
   {
    "id": "ikwilhuren:ikwilhuren.nu/object/den-haag-2511dk-483-turfhaven-b2d7b08a2819bfb6b32b150701bb0169",
    "bron": "ikwilhuren",
