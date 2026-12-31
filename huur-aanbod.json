@@ -1,48 +1,48 @@
 {
- "bijgewerkt": "2026-12-31T01:39:35.840Z",
- "laatsteVolledig": "2026-12-31T01:39:35.840Z",
+ "bijgewerkt": "2026-12-31T08:34:29.057Z",
+ "laatsteVolledig": "2026-12-31T08:34:29.057Z",
  "bronnen": {
   "rdam": {
    "naam": "Rdam Makelaars",
    "ok": true,
    "aantal": 67,
-   "tijd": "2026-12-31T01:39:35.840Z"
+   "tijd": "2026-12-31T08:34:29.057Z"
   },
   "riva": {
    "naam": "Riva Rentals",
    "ok": true,
    "aantal": 63,
-   "tijd": "2026-12-31T01:39:35.840Z"
+   "tijd": "2026-12-31T08:34:29.057Z"
   },
   "voorberg": {
    "naam": "Voorberg",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-31T01:39:35.840Z"
+   "tijd": "2026-12-31T08:34:29.057Z"
   },
   "fonzt": {
    "naam": "FONZT",
    "ok": true,
    "aantal": 0,
-   "tijd": "2026-12-31T01:39:35.840Z"
+   "tijd": "2026-12-31T08:34:29.057Z"
   },
   "atta": {
    "naam": "Atta Makelaars",
    "ok": true,
    "aantal": 1,
-   "tijd": "2026-12-31T01:39:35.840Z"
+   "tijd": "2026-12-31T08:34:29.057Z"
   },
   "ikwilhuren": {
    "naam": "Ik wil huren",
    "ok": true,
-   "aantal": 25,
-   "tijd": "2026-12-31T01:39:35.840Z"
+   "aantal": 24,
+   "tijd": "2026-12-31T08:34:29.057Z"
   },
   "woonzeker": {
    "naam": "Woonzeker",
    "ok": true,
    "aantal": 20,
-   "tijd": "2026-12-31T01:39:35.840Z"
+   "tijd": "2026-12-31T08:34:29.057Z"
   }
  },
  "woningen": [
@@ -64,25 +64,6 @@
    "lat": 52.067004,
    "lng": 4.34936,
    "eersteGezien": "2026-12-31T01:39:35.840Z"
-  },
-  {
-   "id": "ikwilhuren:ikwilhuren.nu/object/den-haag-2511dk-483-turfhaven-b2d7b08a2819bfb6b32b150701bb0169",
-   "bron": "ikwilhuren",
-   "bronNaam": "Ik wil huren",
-   "adres": "Turfhaven 483",
-   "plaats": "Den Haag",
-   "wijk": "",
-   "postcode": "2511DK",
-   "prijs": 1877,
-   "slaapkamers": 2,
-   "kamers": 0,
-   "m2": 84,
-   "type": "Appartement",
-   "url": "https://ikwilhuren.nu/object/den-haag-2511dk-483-turfhaven-b2d7b08a2819bfb6b32b150701bb0169/",
-   "foto": "https://d.static.nbo.nl/media/2f/2f9a1ab4ffdea026ed6ba2b06cdd997e/768x510/thumb.jpg",
-   "lat": 52.077722,
-   "lng": 4.319736,
-   "eersteGezien": "2026-12-30T21:06:39.206Z"
   },
   {
    "id": "riva:rivarentals.nl/object/walravenstraat-rotterdam-h178262269",
