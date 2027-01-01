@@ -1,51 +1,70 @@
 {
- "bijgewerkt": "2027-01-01T10:15:15.169Z",
- "laatsteVolledig": "2027-01-01T10:15:15.169Z",
+ "bijgewerkt": "2027-01-01T18:14:19.465Z",
+ "laatsteVolledig": "2027-01-01T18:14:19.465Z",
  "bronnen": {
   "rdam": {
    "naam": "Rdam Makelaars",
    "ok": true,
    "aantal": 67,
-   "tijd": "2027-01-01T10:15:15.169Z"
+   "tijd": "2027-01-01T18:14:19.465Z"
   },
   "riva": {
    "naam": "Riva Rentals",
    "ok": true,
    "aantal": 63,
-   "tijd": "2027-01-01T10:15:15.169Z"
+   "tijd": "2027-01-01T18:14:19.465Z"
   },
   "voorberg": {
    "naam": "Voorberg",
    "ok": true,
    "aantal": 1,
-   "tijd": "2027-01-01T10:15:15.169Z"
+   "tijd": "2027-01-01T18:14:19.465Z"
   },
   "fonzt": {
    "naam": "FONZT",
    "ok": true,
    "aantal": 0,
-   "tijd": "2027-01-01T10:15:15.169Z"
+   "tijd": "2027-01-01T18:14:19.465Z"
   },
   "atta": {
    "naam": "Atta Makelaars",
    "ok": true,
    "aantal": 1,
-   "tijd": "2027-01-01T10:15:15.169Z"
+   "tijd": "2027-01-01T18:14:19.465Z"
   },
   "ikwilhuren": {
    "naam": "Ik wil huren",
    "ok": true,
    "aantal": 22,
-   "tijd": "2027-01-01T10:15:15.169Z"
+   "tijd": "2027-01-01T18:14:19.465Z"
   },
   "woonzeker": {
    "naam": "Woonzeker",
    "ok": true,
    "aantal": 21,
-   "tijd": "2027-01-01T10:15:15.169Z"
+   "tijd": "2027-01-01T18:14:19.465Z"
   }
  },
  "woningen": [
+  {
+   "id": "ikwilhuren:ikwilhuren.nu/object/den-haag-2516ck-97-c-maanplein-8184271839ece4cc5b52767d30a7c56a",
+   "bron": "ikwilhuren",
+   "bronNaam": "Ik wil huren",
+   "adres": "Maanplein 97 C",
+   "plaats": "Den Haag",
+   "wijk": "",
+   "postcode": "2516CK",
+   "prijs": 1922,
+   "slaapkamers": 1,
+   "kamers": 0,
+   "m2": 121,
+   "type": "Appartement",
+   "url": "https://ikwilhuren.nu/object/den-haag-2516ck-97-c-maanplein-8184271839ece4cc5b52767d30a7c56a/",
+   "foto": "https://d.static.nbo.nl/media/1e/1e59bca173066ab34eaf0112d714e587/768x510/thumb.jpg",
+   "lat": 52.067004,
+   "lng": 4.34936,
+   "eersteGezien": "2027-01-01T18:14:19.465Z"
+  },
   {
    "id": "riva:rivarentals.nl/object/walravenstraat-rotterdam-h178262269",
    "bron": "riva",
@@ -1242,25 +1261,6 @@
    "lat": 51.921707,
    "lng": 4.538174,
    "eersteGezien": "2027-01-01T02:43:26.122Z"
-  },
-  {
-   "id": "ikwilhuren:ikwilhuren.nu/object/rijswijk-2284bs-156-prinses-alexia-promenade-926a27f2cc1b0c3918c3f1be55ae764d",
-   "bron": "ikwilhuren",
-   "bronNaam": "Ik wil huren",
-   "adres": "Prinses Alexia Promenade 156",
-   "plaats": "Rijswijk",
-   "wijk": "",
-   "postcode": "2284BS",
-   "prijs": 1822,
-   "slaapkamers": 2,
-   "kamers": 0,
-   "m2": 98,
-   "type": "Appartement",
-   "url": "https://ikwilhuren.nu/object/rijswijk-2284bs-156-prinses-alexia-promenade-926a27f2cc1b0c3918c3f1be55ae764d/",
-   "foto": "https://d.static.nbo.nl/media/79/793bbde5edf0a41b05f22f7cb8eb2dde/768x510/thumb.jpg",
-   "lat": 52.03807,
-   "lng": 4.315408,
-   "eersteGezien": "2026-12-31T16:41:28.992Z"
   },
   {
    "id": "woonzeker:woonzeker.com/huur/woningen/wolphaertsbocht-455-a-01",
